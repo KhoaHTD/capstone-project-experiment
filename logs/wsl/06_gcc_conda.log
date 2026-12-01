@@ -1,0 +1,7 @@
+Preparing transaction: ...working... done
+Verifying transaction: ...working... done
+Executing transaction: ...working... done
+~/miniconda3/envs/sciver-gpu/bin/gcc
+gcc (conda-forge gcc 16.2.0-7) 16.2.0
+/usr/lib/wsl/lib/libcuda.so
+/usr/lib/wsl/lib/libcuda.so.1

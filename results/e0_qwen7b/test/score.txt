@@ -1,0 +1,8 @@
+== Điểm test
+loại            n     gốc    chặt
+direct        502    59.6    57.8
+parallel      505    55.0    50.9
+sequential    499    53.3    49.7
+analytical    494    61.7    58.3
+total        2000    57.4    54.1
+Không đọc được kết luận (cách chặt): 106/2000

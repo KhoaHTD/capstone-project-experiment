@@ -1,0 +1,96 @@
+[2026-11-30T04:20:34] == valset.json: 1000 mẫu, 20 lô x 50; đã xong 0 lô
+[2026-11-30T04:20:34] [patch] Nạp mô hình, kwargs: {'tensor_parallel_size': 1, 'limit_mm_per_prompt': {'image': 2}, 'max_model_len': 45056, 'gpu_memory_utilization': 0.86, 'max_num_seqs': 16, 'cpu_offload_gb': 7.0}
+[2026-11-30T04:22:23] [patch] Nạp xong sau 108.3s
+[2026-11-30T05:04:10] Lô 1/20 xong (ok) trong 2616s = 52.3s/mẫu | tổng 1/20 lô
+[2026-11-30T05:28:17] LỖI ENGINE (RuntimeError: CUDA driver error: device not ready) ở nhóm 50..99 — lô 1 đã sập 1 lần -> thoát để khởi động lại
+[2026-11-30T05:28:55] == valset.json: 1000 mẫu, 20 lô x 50; đã xong 1 lô
+[2026-11-30T05:28:55] Lô 1 đã làm sập engine 1 lần -> chạy theo nhóm 25 mẫu
+[2026-11-30T05:28:55] [patch] Nạp mô hình, kwargs: {'tensor_parallel_size': 1, 'limit_mm_per_prompt': {'image': 2}, 'max_model_len': 45056, 'gpu_memory_utilization': 0.86, 'max_num_seqs': 16, 'cpu_offload_gb': 7.0}
+[2026-11-30T05:30:54] [patch] Nạp xong sau 119.4s
+[2026-11-30T06:23:22] Lô 2/20 xong (sub25) trong 3267s = 65.3s/mẫu
+[2026-11-30T07:14:45] Lô 3/20 xong (ok) trong 3083s = 61.7s/mẫu | tổng 3/20 lô
+[2026-11-30T07:59:34] Lô 4/20 xong (ok) trong 2690s = 53.8s/mẫu | tổng 4/20 lô
+[2026-11-30T08:45:01] Lô 5/20 xong (ok) trong 2727s = 54.5s/mẫu | tổng 5/20 lô
+[2026-11-30T09:26:51] Lô 6/20 xong (ok) trong 2510s = 50.2s/mẫu | tổng 6/20 lô
+[2026-11-30T10:08:37] Lô 7/20 xong (ok) trong 2506s = 50.1s/mẫu | tổng 7/20 lô
+[2026-11-30T10:49:15] Lô 8/20 xong (ok) trong 2438s = 48.8s/mẫu | tổng 8/20 lô
+[2026-11-30T10:50:10] LỖI ENGINE (RuntimeError: CUDA driver error: device not ready) ở nhóm 400..449 — lô 8 đã sập 1 lần -> thoát để khởi động lại
+[2026-11-30T10:50:50] == valset.json: 1000 mẫu, 20 lô x 50; đã xong 8 lô
+[2026-11-30T10:50:50] Lô 8 đã làm sập engine 1 lần -> chạy theo nhóm 25 mẫu
+[2026-11-30T10:50:50] [patch] Nạp mô hình, kwargs: {'tensor_parallel_size': 1, 'limit_mm_per_prompt': {'image': 2}, 'max_model_len': 45056, 'gpu_memory_utilization': 0.86, 'max_num_seqs': 16, 'cpu_offload_gb': 7.0}
+[2026-11-30T10:52:31] [patch] Nạp xong sau 101.6s
+[2026-11-30T11:38:32] Lô 9/20 xong (sub25) trong 2863s = 57.3s/mẫu
+[2026-11-30T12:18:49] Lô 10/20 xong (ok) trong 2417s = 48.3s/mẫu | tổng 10/20 lô
+[2026-11-30T13:17:06] Lô 11/20 xong (ok) trong 3497s = 69.9s/mẫu | tổng 11/20 lô
+[2026-11-30T14:14:51] LỖI ENGINE (RuntimeError: CUDA driver error: device not ready) ở nhóm 550..599 — lô 11 đã sập 1 lần -> thoát để khởi động lại
+[2026-11-30T14:15:31] == valset.json: 1000 mẫu, 20 lô x 50; đã xong 11 lô
+[2026-11-30T14:15:31] Lô 11 đã làm sập engine 1 lần -> chạy theo nhóm 25 mẫu
+[2026-11-30T14:15:31] [patch] Nạp mô hình, kwargs: {'tensor_parallel_size': 1, 'limit_mm_per_prompt': {'image': 2}, 'max_model_len': 45056, 'gpu_memory_utilization': 0.86, 'max_num_seqs': 16, 'cpu_offload_gb': 7.0}
+[2026-11-30T14:17:23] [patch] Nạp xong sau 112.3s
+[2026-11-30T15:16:59] LỖI ENGINE (RuntimeError: CUDA driver error: device not ready) ở nhóm 575..599 — lô 11 đã sập 2 lần -> thoát để khởi động lại
+[2026-11-30T15:17:37] == valset.json: 1000 mẫu, 20 lô x 50; đã xong 11 lô
+[2026-11-30T15:17:37] Lô 11 đã làm sập engine 2 lần -> chạy theo nhóm 12 mẫu
+[2026-11-30T15:17:37]   dùng lại 25 mẫu đã xong từ done_items/
+[2026-11-30T15:17:37] [patch] Nạp mô hình, kwargs: {'tensor_parallel_size': 1, 'limit_mm_per_prompt': {'image': 2}, 'max_model_len': 45056, 'gpu_memory_utilization': 0.86, 'max_num_seqs': 16, 'cpu_offload_gb': 7.0}
+[2026-11-30T15:19:20] [patch] Nạp xong sau 103.1s
+[2026-11-30T15:56:33] Lô 12/20 xong (sub12) trong 2336s = 46.7s/mẫu
+[2026-11-30T16:52:39] LỖI ENGINE (RuntimeError: CUDA driver error: device not ready) ở nhóm 600..649 — lô 12 đã sập 1 lần -> thoát để khởi động lại
+[2026-11-30T16:53:18] == valset.json: 1000 mẫu, 20 lô x 50; đã xong 12 lô
+[2026-11-30T16:53:18] Lô 12 đã làm sập engine 1 lần -> chạy theo nhóm 25 mẫu
+[2026-11-30T16:53:18] [patch] Nạp mô hình, kwargs: {'tensor_parallel_size': 1, 'limit_mm_per_prompt': {'image': 2}, 'max_model_len': 45056, 'gpu_memory_utilization': 0.86, 'max_num_seqs': 16, 'cpu_offload_gb': 7.0}
+[2026-11-30T16:55:06] [patch] Nạp xong sau 107.5s
+[2026-11-30T17:24:32] LỖI ENGINE (RuntimeError: CUDA driver error: device not ready) ở nhóm 625..649 — lô 12 đã sập 2 lần -> thoát để khởi động lại
+[2026-11-30T17:25:10] == valset.json: 1000 mẫu, 20 lô x 50; đã xong 12 lô
+[2026-11-30T17:25:10] Lô 12 đã làm sập engine 2 lần -> chạy theo nhóm 12 mẫu
+[2026-11-30T17:25:10]   dùng lại 25 mẫu đã xong từ done_items/
+[2026-11-30T17:25:10] [patch] Nạp mô hình, kwargs: {'tensor_parallel_size': 1, 'limit_mm_per_prompt': {'image': 2}, 'max_model_len': 45056, 'gpu_memory_utilization': 0.86, 'max_num_seqs': 16, 'cpu_offload_gb': 7.0}
+[2026-11-30T17:27:00] [patch] Nạp xong sau 110.1s
+[2026-11-30T17:29:15] LỖI ENGINE (RuntimeError: CUDA driver error: device not ready) ở nhóm 625..636 — lô 12 đã sập 3 lần -> thoát để khởi động lại
+[2026-11-30T17:29:54] == valset.json: 1000 mẫu, 20 lô x 50; đã xong 12 lô
+[2026-11-30T17:29:54] Lô 12 đã làm sập engine 3 lần -> chạy theo nhóm 6 mẫu
+[2026-11-30T17:29:54]   dùng lại 25 mẫu đã xong từ done_items/
+[2026-11-30T17:29:54] [patch] Nạp mô hình, kwargs: {'tensor_parallel_size': 1, 'limit_mm_per_prompt': {'image': 2}, 'max_model_len': 45056, 'gpu_memory_utilization': 0.86, 'max_num_seqs': 16, 'cpu_offload_gb': 7.0}
+[2026-11-30T17:31:37] [patch] Nạp xong sau 103.4s
+[2026-11-30T17:33:53] LỖI ENGINE (RuntimeError: CUDA driver error: device not ready) ở nhóm 625..630 — lô 12 đã sập 4 lần -> thoát để khởi động lại
+[2026-11-30T17:34:30] == valset.json: 1000 mẫu, 20 lô x 50; đã xong 12 lô
+[2026-11-30T17:34:30] Lô 12 đã làm sập engine 4 lần -> chạy theo nhóm 3 mẫu
+[2026-11-30T17:34:30]   dùng lại 25 mẫu đã xong từ done_items/
+[2026-11-30T17:34:30] [patch] Nạp mô hình, kwargs: {'tensor_parallel_size': 1, 'limit_mm_per_prompt': {'image': 2}, 'max_model_len': 45056, 'gpu_memory_utilization': 0.86, 'max_num_seqs': 16, 'cpu_offload_gb': 7.0}
+[2026-11-30T17:36:06] [patch] Nạp xong sau 96.7s
+[2026-11-30T17:40:39] LỖI ENGINE (RuntimeError: CUDA driver error: device not ready) ở nhóm 628..630 — lô 12 đã sập 5 lần -> thoát để khởi động lại
+[2026-11-30T17:41:17] == valset.json: 1000 mẫu, 20 lô x 50; đã xong 12 lô
+[2026-11-30T17:41:17] Lô 12 đã làm sập engine 5 lần -> chạy theo nhóm 1 mẫu
+[2026-11-30T17:41:17]   dùng lại 28 mẫu đã xong từ done_items/
+[2026-11-30T17:41:17] [patch] Nạp mô hình, kwargs: {'tensor_parallel_size': 1, 'limit_mm_per_prompt': {'image': 2}, 'max_model_len': 45056, 'gpu_memory_utilization': 0.86, 'max_num_seqs': 16, 'cpu_offload_gb': 7.0}
+[2026-11-30T17:43:03] [patch] Nạp xong sau 106.0s
+[2026-11-30T19:41:32] Lô 13/20 xong (sub1) trong 7215s = 144.3s/mẫu
+[2026-11-30T20:41:48] Lô 14/20 xong (ok) trong 3616s = 72.3s/mẫu | tổng 14/20 lô
+[2026-11-30T21:43:42] Lô 15/20 xong (ok) trong 3713s = 74.3s/mẫu | tổng 15/20 lô
+[2026-11-30T22:45:00] Lô 16/20 xong (ok) trong 3679s = 73.6s/mẫu | tổng 16/20 lô
+[2026-11-30T23:38:16] Lô 17/20 xong (ok) trong 3196s = 63.9s/mẫu | tổng 17/20 lô
+[2026-12-01T00:47:38] Lô 18/20 xong (ok) trong 4162s = 83.2s/mẫu | tổng 18/20 lô
+[2026-12-01T01:03:21] LỖI ENGINE (RuntimeError: CUDA driver error: device not ready) ở nhóm 900..949 — lô 18 đã sập 1 lần -> thoát để khởi động lại
+[2026-12-01T01:04:02] == valset.json: 1000 mẫu, 20 lô x 50; đã xong 18 lô
+[2026-12-01T01:04:02] Lô 18 đã làm sập engine 1 lần -> chạy theo nhóm 25 mẫu
+[2026-12-01T01:04:02] [patch] Nạp mô hình, kwargs: {'tensor_parallel_size': 1, 'limit_mm_per_prompt': {'image': 2}, 'max_model_len': 45056, 'gpu_memory_utilization': 0.86, 'max_num_seqs': 16, 'cpu_offload_gb': 7.0}
+[2026-12-01T01:05:52] [patch] Nạp xong sau 110.2s
+[2026-12-01T01:21:16] LỖI ENGINE (RuntimeError: CUDA driver error: device not ready) ở nhóm 900..924 — lô 18 đã sập 2 lần -> thoát để khởi động lại
+[2026-12-01T01:21:56] == valset.json: 1000 mẫu, 20 lô x 50; đã xong 18 lô
+[2026-12-01T01:21:56] Lô 18 đã làm sập engine 2 lần -> chạy theo nhóm 12 mẫu
+[2026-12-01T01:21:56] [patch] Nạp mô hình, kwargs: {'tensor_parallel_size': 1, 'limit_mm_per_prompt': {'image': 2}, 'max_model_len': 45056, 'gpu_memory_utilization': 0.86, 'max_num_seqs': 16, 'cpu_offload_gb': 7.0}
+[2026-12-01T01:23:52] [patch] Nạp xong sau 116.2s
+[2026-12-01T01:40:48] LỖI ENGINE (RuntimeError: CUDA driver error: device not ready) ở nhóm 912..923 — lô 18 đã sập 3 lần -> thoát để khởi động lại
+[2026-12-01T01:41:28] == valset.json: 1000 mẫu, 20 lô x 50; đã xong 18 lô
+[2026-12-01T01:41:28] Lô 18 đã làm sập engine 3 lần -> chạy theo nhóm 6 mẫu
+[2026-12-01T01:41:28]   dùng lại 12 mẫu đã xong từ done_items/
+[2026-12-01T01:41:28] [patch] Nạp mô hình, kwargs: {'tensor_parallel_size': 1, 'limit_mm_per_prompt': {'image': 2}, 'max_model_len': 45056, 'gpu_memory_utilization': 0.86, 'max_num_seqs': 16, 'cpu_offload_gb': 7.0}
+[2026-12-01T01:43:21] [patch] Nạp xong sau 112.9s
+[2026-12-01T02:29:52] LỖI ENGINE (RuntimeError: CUDA driver error: device not ready) ở nhóm 936..941 — lô 18 đã sập 4 lần -> thoát để khởi động lại
+[2026-12-01T02:30:31] == valset.json: 1000 mẫu, 20 lô x 50; đã xong 18 lô
+[2026-12-01T02:30:31] Lô 18 đã làm sập engine 4 lần -> chạy theo nhóm 3 mẫu
+[2026-12-01T02:30:31]   dùng lại 36 mẫu đã xong từ done_items/
+[2026-12-01T02:30:31] [patch] Nạp mô hình, kwargs: {'tensor_parallel_size': 1, 'limit_mm_per_prompt': {'image': 2}, 'max_model_len': 45056, 'gpu_memory_utilization': 0.86, 'max_num_seqs': 16, 'cpu_offload_gb': 7.0}
+[2026-12-01T02:32:14] [patch] Nạp xong sau 102.5s
+[2026-12-01T03:03:16] Lô 19/20 xong (sub3) trong 1965s = 39.3s/mẫu
+[2026-12-01T04:09:41] Lô 20/20 xong (ok) trong 3985s = 79.7s/mẫu | tổng 20/20 lô
+[2026-12-01T04:09:41] == XONG valset.json: 1000 mẫu, lỗi chạy 0 -> ~/capstone-sciver/outputs/table4_qwen7b_t0/A_SD_bm25/Qwen2.5-VL-7B-Instruct.json

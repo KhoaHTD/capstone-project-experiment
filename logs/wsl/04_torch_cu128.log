@@ -1,0 +1,25 @@
+== Gói hiện tại
+torch                                    2.7.0
+torchaudio                               2.7.0
+torchvision                              0.22.0
+transformers                             4.52.4
+vllm                                     0.9.0.1
+xformers                                 0.0.30
+== Cài torch 2.7.0 / torchvision 0.22.0 / torchaudio 2.7.0 bản cu128
+torch cu128: OK
+== Thử xformers 0.0.30 bản cu128 (nếu có)
+xformers cu128: OK
+== Gói sau khi đổi
+torch                                    2.7.0+cu128
+torchaudio                               2.7.0+cu128
+torchvision                              0.22.0+cu128
+transformers                             4.52.4
+vllm                                     0.9.0.1
+xformers                                 0.0.30
+== Kiểm tra torch trên GPU
+torch 2.7.0+cu128 | CUDA build 12.8
+capability: (12, 0) | arch list: ['sm_75', 'sm_80', 'sm_86', 'sm_90', 'sm_100', 'sm_120', 'compute_120']
+matmul ok: True
+== Kiểm tra kernel biên dịch sẵn của vLLM (_C)
+vllm 0.9.0.1 | kernel rms_norm trên GPU: OK
+Xong 04_torch_cu128.sh

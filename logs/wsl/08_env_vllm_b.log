@@ -1,0 +1,10 @@
+== Gói chính
+torch                                    2.8.0
+torchvision                              0.23.0
+transformers                             5.20.2
+triton                                   3.4.0
+vllm                                     0.10.2
+xformers                                 0.0.32.post1
+torch 2.8.0+cu128 | CUDA build 12.8 | arch: ['sm_70', 'sm_75', 'sm_80', 'sm_86', 'sm_90', 'sm_100', 'sm_120']
+matmul ok: True
+Xong 08_env_vllm_b.sh

@@ -1,0 +1,19 @@
+Đã đồng bộ code.
+== N=5 cpu_offload_gb=7 out=outputs/qwen7b_smoke (2026-11-12T03:41:42+07:00)
+[patch] is_pin_memory_available -> True (WSL)
+[patch] LLM kwargs: {'tensor_parallel_size': 1, 'limit_mm_per_prompt': {'image': 2}, 'max_model_len': 16384, 'gpu_memory_utilization': 0.9, 'max_num_seqs': 8, 'cpu_offload_gb': 7.0}
+INFO 11-12 03:41:49 [utils.py:328] non-default args: {'max_model_len': 16384, 'cpu_offload_gb': 7.0, 'max_num_seqs': 8, 'disable_log_stats': True, 'limit_mm_per_prompt': {'image': 2}, 'model': 'Qwen/Qwen2.5-VL-7B-Instruct'}
+INFO 11-12 03:41:59 [core.py:76] Initializing a V1 LLM engine (v0.10.2) with config: model='Qwen/Qwen2.5-VL-7B-Instruct', speculative_config=None, tokenizer='Qwen/Qwen2.5-VL-7B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=16384, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, decoding_config=DecodingConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_backend=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=Qwen/Qwen2.5-VL-7B-Instruct, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=True, pooler_config=None, compilation_config={"level":3,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":["vllm.unified_attention","vllm.unified_attention_with_output","vllm.mamba_mixer2","vllm.mamba_mixer","vllm.short_conv","vllm.linear_attention","vllm.plamo2_mamba_mixer","vllm.gdn_attention"],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"cudagraph_mode":1,"use_cudagraph":true,"cudagraph_num_of_warmups":1,"cudagraph_capture_sizes":[16,8,4,2,1],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"pass_config":{},"max_capture_size":16,"local_cache_dir":null}
+WARNING 11-12 03:42:04 [cuda.py:217] Current `vllm-flash-attn` has a bug inside vision module, so we use xformers backend instead. You can run `pip install flash-attn` to use flash-attention backend.
+INFO 11-12 03:42:04 [cuda.py:362] Using Flash Attention backend on V1 engine.
+INFO 11-12 03:42:13 [weight_utils.py:348] Using model weights format ['*.safetensors']
+INFO 11-12 03:42:43 [gpu_model_runner.py:2392] Model loading took 8.5948 GiB and 39.205859 seconds
+CUDA error (/__w/xformers/xformers/third_party/flash-attention/hopper/flash_fwd_launch_template.h:188): invalid argument
+== Chấm điểm
+Traceback (most recent call last):
+  File "~/capstone-sciver/src/score.py", line 24, in <module>
+    items = json.load(open(sys.argv[1], encoding="utf-8"))
+FileNotFoundError: [Errno 2] No such file or directory: 'outputs/qwen7b_smoke/Qwen2.5-VL-7B-Instruct.json'
+== repo gốc có bị đổi không:
+?? model_inference/__pycache__/
+?? utils/__pycache__/

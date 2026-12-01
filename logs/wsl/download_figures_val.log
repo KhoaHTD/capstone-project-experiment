@@ -1,0 +1,51 @@
+[fig] 405 bài, 3461 biểu đồ thiếu ảnh
+[fig] 405 bài, 3461 biểu đồ thiếu ảnh
+[fig] 100/3461 | mới 47 | đã có 53 | lỗi 0
+~/miniconda3/envs/sciver-vllm/lib/python3.10/site-packages/PIL/Image.py:3578: DecompressionBombWarning: Image size (136704000 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
+  warnings.warn(
+[fig] 200/3461 | mới 147 | đã có 53 | lỗi 0
+[fig] 300/3461 | mới 247 | đã có 53 | lỗi 0
+[fig] 400/3461 | mới 347 | đã có 53 | lỗi 0
+[fig] 500/3461 | mới 447 | đã có 53 | lỗi 0
+~/miniconda3/envs/sciver-vllm/lib/python3.10/site-packages/PIL/Image.py:3578: DecompressionBombWarning: Image size (91047000 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
+  warnings.warn(
+[fig] 600/3461 | mới 546 | đã có 53 | lỗi 1
+~/miniconda3/envs/sciver-vllm/lib/python3.10/site-packages/PIL/Image.py:3578: DecompressionBombWarning: Image size (92298144 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
+  warnings.warn(
+~/miniconda3/envs/sciver-vllm/lib/python3.10/site-packages/PIL/Image.py:3578: DecompressionBombWarning: Image size (108471917 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
+  warnings.warn(
+~/miniconda3/envs/sciver-vllm/lib/python3.10/site-packages/PIL/Image.py:3578: DecompressionBombWarning: Image size (108470082 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
+  warnings.warn(
+[fig] 700/3461 | mới 645 | đã có 53 | lỗi 2
+[fig] 800/3461 | mới 745 | đã có 53 | lỗi 2
+[fig] 900/3461 | mới 845 | đã có 53 | lỗi 2
+[fig] 1000/3461 | mới 944 | đã có 53 | lỗi 3
+[fig] 1100/3461 | mới 1044 | đã có 53 | lỗi 3
+[fig] 1200/3461 | mới 1144 | đã có 53 | lỗi 3
+[fig] 1300/3461 | mới 1242 | đã có 53 | lỗi 5
+[fig] 1400/3461 | mới 1342 | đã có 53 | lỗi 5
+[fig] 1500/3461 | mới 1442 | đã có 53 | lỗi 5
+[fig] 1600/3461 | mới 1542 | đã có 53 | lỗi 5
+[fig] 1700/3461 | mới 1642 | đã có 53 | lỗi 5
+[fig] 1800/3461 | mới 1733 | đã có 53 | lỗi 14
+[fig] 1900/3461 | mới 1833 | đã có 53 | lỗi 14
+[fig] 2000/3461 | mới 1931 | đã có 53 | lỗi 16
+[fig] 2100/3461 | mới 2031 | đã có 53 | lỗi 16
+[fig] 2200/3461 | mới 2130 | đã có 53 | lỗi 17
+[fig] 2300/3461 | mới 2230 | đã có 53 | lỗi 17
+[fig] 2400/3461 | mới 2328 | đã có 53 | lỗi 19
+[fig] 2500/3461 | mới 2428 | đã có 53 | lỗi 19
+[fig] 2600/3461 | mới 2528 | đã có 53 | lỗi 19
+[fig] 2700/3461 | mới 2627 | đã có 53 | lỗi 20
+~/miniconda3/envs/sciver-vllm/lib/python3.10/site-packages/PIL/Image.py:3578: DecompressionBombWarning: Image size (107434016 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
+  warnings.warn(
+~/miniconda3/envs/sciver-vllm/lib/python3.10/site-packages/PIL/Image.py:3578: DecompressionBombWarning: Image size (105785656 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
+  warnings.warn(
+[fig] 2800/3461 | mới 2725 | đã có 53 | lỗi 22
+[fig] 2900/3461 | mới 2825 | đã có 53 | lỗi 22
+[fig] 3000/3461 | mới 2925 | đã có 53 | lỗi 22
+[fig] 3100/3461 | mới 3025 | đã có 53 | lỗi 22
+[fig] 3200/3461 | mới 3123 | đã có 53 | lỗi 24
+[fig] 3300/3461 | mới 3222 | đã có 53 | lỗi 25
+[fig] 3400/3461 | mới 3322 | đã có 53 | lỗi 25
+[fig] XONG: mới 3383 | đã có 53 | lỗi 25 / 3461

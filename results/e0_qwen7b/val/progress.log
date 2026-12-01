@@ -1,0 +1,46 @@
+[2026-11-12T07:46:37] == valset.json: 1000 mẫu, 20 lô x 50; đã xong 0 lô
+[2026-11-12T07:46:37] [patch] Nạp mô hình, kwargs: {'tensor_parallel_size': 1, 'limit_mm_per_prompt': {'image': 2}, 'max_model_len': 32768, 'gpu_memory_utilization': 0.9, 'max_num_seqs': 16, 'cpu_offload_gb': 7.0}
+[2026-11-12T07:48:40] [patch] Nạp xong sau 123.0s
+[2026-11-12T08:20:52] Lô 1/20 xong (ok) trong 2055s = 41.1s/mẫu | tổng 1/20 lô
+[2026-11-12T09:22:30] Lô 2/20 xong (ok) trong 3698s = 74.0s/mẫu | tổng 2/20 lô
+[2026-11-12T10:17:00] Lô 3/20 xong (ok) trong 3270s = 65.4s/mẫu | tổng 3/20 lô
+[2026-11-12T10:59:14] Lô 4/20 xong (ok) trong 2534s = 50.7s/mẫu | tổng 4/20 lô
+[2026-11-12T11:43:33] Lô 5/20 xong (ok) trong 2659s = 53.2s/mẫu | tổng 5/20 lô
+[2026-11-12T12:14:13] Lô 6/20 xong (ok) trong 1841s = 36.8s/mẫu | tổng 6/20 lô
+[2026-11-12T12:42:34] Lô 7/20 xong (ok) trong 1701s = 34.0s/mẫu | tổng 7/20 lô
+[2026-11-12T13:06:40] Lô 8/20 xong (ok) trong 1446s = 28.9s/mẫu | tổng 8/20 lô
+[2026-11-12T13:43:52] Lô 9/20 xong (ok) trong 2232s = 44.6s/mẫu | tổng 9/20 lô
+[2026-11-12T14:11:08] Lô 10/20 xong (ok) trong 1637s = 32.7s/mẫu | tổng 10/20 lô
+[2026-11-12T14:21:23] Lô 10 lỗi cả lô: AcceleratorError: CUDA error: out of memory
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+ -> chia đôi
+[2026-11-12T14:21:30]   nhóm 500..524 lỗi (AssertionError) -> chia đôi
+[2026-11-12T16:28:02] == valset.json: 1000 mẫu, 20 lô x 50; đã xong 10 lô
+[2026-11-12T16:28:02] Lô 10 đã làm sập engine 1 lần -> chạy theo nhóm 25 mẫu
+[2026-11-12T16:28:02] [patch] Nạp mô hình, kwargs: {'tensor_parallel_size': 1, 'limit_mm_per_prompt': {'image': 2}, 'max_model_len': 32768, 'gpu_memory_utilization': 0.86, 'max_num_seqs': 16, 'cpu_offload_gb': 7.0}
+[2026-11-12T16:29:53] [patch] Nạp xong sau 111.6s
+[2026-11-12T17:17:22] Lô 11/20 xong (sub25) trong 2960s = 59.2s/mẫu
+[2026-11-12T17:17:32] Lô 11 lỗi cả lô: ValueError: The decoder prompt (length 34597) is longer than the maximum model length of 32768. Make sure that `max_model_len` is no smaller than the number of text tokens plus multimodal tokens. For image inputs, the number of image tokens depends on the number of images, and possibly their aspect ratios as we -> chia đôi
+[2026-11-12T17:17:38]   nhóm 550..574 lỗi (ValueError) -> chia đôi
+[2026-11-12T17:17:44]   nhóm 550..561 lỗi (ValueError) -> chia đôi
+[2026-11-12T17:17:47]   nhóm 550..555 lỗi (ValueError) -> chia đôi
+[2026-11-12T17:17:52]   nhóm 550..552 lỗi (ValueError) -> chia đôi
+[2026-11-12T17:17:58]   mẫu 550 lỗi: ValueError: The decoder prompt (length 34597) is longer than the maximum model length of 32768. Make sure that `max_model_len` is no smaller than the number of text tokens plus multimodal tokens. For 
+[2026-11-12T18:18:11] Lô 12/20 xong (split) trong 3649s = 73.0s/mẫu | tổng 12/20 lô
+[2026-11-12T18:18:38] Lô 12 lỗi cả lô: ValueError: The decoder prompt (length 35425) is longer than the maximum model length of 32768. Make sure that `max_model_len` is no smaller than the number of text tokens plus multimodal tokens. For image inputs, the number of image tokens depends on the number of images, and possibly their aspect ratios as we -> chia đôi
+[2026-11-12T21:03:30] == valset.json: 1000 mẫu, 20 lô x 50; đã xong 12 lô
+[2026-11-12T21:03:30] [patch] Nạp mô hình, kwargs: {'tensor_parallel_size': 1, 'limit_mm_per_prompt': {'image': 2}, 'max_model_len': 45056, 'gpu_memory_utilization': 0.86, 'max_num_seqs': 16, 'cpu_offload_gb': 7.0}
+[2026-11-12T21:05:42] [patch] Nạp xong sau 131.6s
+[2026-11-12T21:51:05] Lô 13/20 xong (ok) trong 2855s = 57.1s/mẫu | tổng 13/20 lô
+[2026-11-12T22:50:44] Lô 14/20 xong (ok) trong 3579s = 71.6s/mẫu | tổng 14/20 lô
+[2026-11-12T23:33:57] Lô 15/20 xong (ok) trong 2593s = 51.9s/mẫu | tổng 15/20 lô
+[2026-11-13T00:15:07] Lô 16/20 xong (ok) trong 2470s = 49.4s/mẫu | tổng 16/20 lô
+[2026-11-13T00:48:00] Lô 17/20 xong (ok) trong 1973s = 39.5s/mẫu | tổng 17/20 lô
+[2026-11-13T01:45:45] Lô 18/20 xong (ok) trong 3465s = 69.3s/mẫu | tổng 18/20 lô
+[2026-11-13T02:45:29] Lô 19/20 xong (ok) trong 3583s = 71.7s/mẫu | tổng 19/20 lô
+[2026-11-13T03:54:11] Lô 20/20 xong (ok) trong 4123s = 82.5s/mẫu | tổng 20/20 lô
+[2026-11-13T03:54:12] Lô 11: chạy lại 1 mẫu lỗi prompt quá dài với max_model_len=45056
+[2026-11-13T04:06:09]   mẫu 550: OK
+[2026-11-13T04:06:09] == XONG valset.json: 1000 mẫu, lỗi chạy 0 -> ~/capstone-sciver/outputs/e0_qwen7b/val/Qwen2.5-VL-7B-Instruct.json

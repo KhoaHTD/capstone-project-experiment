@@ -1,0 +1,783 @@
+== BẮT ĐẦU 2026-11-19T02:19:18+07:00
+[2026-11-19T02:19:23] 4260 item {'chart/image': 4243, 'chart/caption_only': 17}
+[2026-11-19T02:19:23] 67 lô, còn 56
+INFO 11-19 02:19:30 [__init__.py:216] Automatically detected platform cuda.
+INFO 11-19 02:19:32 [utils.py:328] non-default args: {'max_model_len': 8192, 'cpu_offload_gb': 7, 'gpu_memory_utilization': 0.66, 'max_num_batched_tokens': 8192, 'max_num_seqs': 16, 'disable_log_stats': True, 'limit_mm_per_prompt': {'image': 1}, 'mm_processor_kwargs': {'min_pixels': 200704, 'max_pixels': 1003520}, 'mm_processor_cache_gb': 0, 'model': 'Qwen/Qwen2.5-VL-7B-Instruct'}
+WARNING 11-19 02:19:32 [__init__.py:554] The global random seed is set to 0. Since VLLM_ENABLE_V1_MULTIPROCESSING is set to False, this may affect the random state of the Python process that launched vLLM.
+INFO 11-19 02:19:38 [__init__.py:742] Resolved architecture: Qwen2_5_VLForConditionalGeneration
+`torch_dtype` is deprecated! Use `dtype` instead!
+INFO 11-19 02:19:38 [__init__.py:1815] Using max model len 8192
+INFO 11-19 02:19:41 [scheduler.py:222] Chunked prefill is enabled with max_num_batched_tokens=8192.
+INFO 11-19 02:19:44 [core.py:76] Initializing a V1 LLM engine (v0.10.2) with config: model='Qwen/Qwen2.5-VL-7B-Instruct', speculative_config=None, tokenizer='Qwen/Qwen2.5-VL-7B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, decoding_config=DecodingConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_backend=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=Qwen/Qwen2.5-VL-7B-Instruct, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=True, pooler_config=None, compilation_config={"level":3,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":["vllm.unified_attention","vllm.unified_attention_with_output","vllm.mamba_mixer2","vllm.mamba_mixer","vllm.short_conv","vllm.linear_attention","vllm.plamo2_mamba_mixer","vllm.gdn_attention"],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"cudagraph_mode":1,"use_cudagraph":true,"cudagraph_num_of_warmups":1,"cudagraph_capture_sizes":[32,24,16,8,4,2,1],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"pass_config":{},"max_capture_size":32,"local_cache_dir":null}
+[W1119 02:19:45.941894570 ProcessGroupNCCL.cpp:981] Warning: TORCH_NCCL_AVOID_RECORD_STREAMS is the default now, this environment variable is thus deprecated. (function operator())
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+INFO 11-19 02:19:45 [parallel_state.py:1165] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+WARNING 11-19 02:19:45 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+
+
+WARNING 11-19 02:19:48 [profiling.py:280] The sequence length (8192) is smaller than the pre-defined worst-case total number of multimodal tokens (8575). This may cause certain multi-modal inputs to fail during inference. To avoid this, you should increase `max_model_len` or reduce `mm_counts`.
+INFO 11-19 02:19:48 [gpu_model_runner.py:2338] Starting to load model Qwen/Qwen2.5-VL-7B-Instruct...
+INFO 11-19 02:19:48 [gpu_model_runner.py:2370] Loading model from scratch...
+INFO 11-19 02:19:48 [cuda.py:362] Using Flash Attention backend on V1 engine.
+INFO 11-19 02:19:56 [weight_utils.py:348] Using model weights format ['*.safetensors']
+
+Loading safetensors checkpoint shards:   0% Completed | 0/5 [00:00<?, ?it/s]
+
+Loading safetensors checkpoint shards:  20% Completed | 1/5 [00:03<00:14,  3.72s/it]
+
+Loading safetensors checkpoint shards:  40% Completed | 2/5 [00:18<00:31, 10.40s/it]
+
+Loading safetensors checkpoint shards:  60% Completed | 3/5 [00:21<00:13,  6.97s/it]
+
+Loading safetensors checkpoint shards:  80% Completed | 4/5 [00:24<00:05,  5.34s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 5/5 [00:29<00:00,  5.36s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 5/5 [00:29<00:00,  5.98s/it]
+
+INFO 11-19 02:20:27 [default_loader.py:268] Loading weights took 28.65 seconds
+INFO 11-19 02:20:31 [gpu_model_runner.py:2392] Model loading took 8.5672 GiB and 37.005154 seconds
+INFO 11-19 02:20:31 [gpu_model_runner.py:3000] Encoder cache will be initialized with a budget of 8192 tokens, and profiled with 1 video items of the maximum feature size.
+INFO 11-19 02:20:41 [backends.py:539] Using cache directory: ~/.cache/vllm/torch_compile_cache/3e3a624b63/rank_0_0/backbone for vLLM's torch.compile
+INFO 11-19 02:20:41 [backends.py:550] Dynamo bytecode transform time: 3.13 s
+INFO 11-19 02:20:43 [backends.py:161] Directly load the compiled graph(s) for dynamic shape from the cache, took 1.740 s
+INFO 11-19 02:20:43 [monitor.py:34] torch.compile takes 3.13 s in total
+INFO 11-19 02:21:12 [gpu_worker.py:298] Available KV cache memory: 0.72 GiB
+INFO 11-19 02:21:13 [kv_cache_utils.py:864] GPU KV cache size: 13,504 tokens
+INFO 11-19 02:21:13 [kv_cache_utils.py:868] Maximum concurrency for 8,192 tokens per request: 1.65x
+
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   0%|          | 0/7 [00:00<?, ?it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  14%|█▍        | 1/7 [00:00<00:02,  2.44it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  29%|██▊       | 2/7 [00:00<00:02,  2.27it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  43%|████▎     | 3/7 [00:01<00:01,  2.92it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  57%|█████▋    | 4/7 [00:01<00:00,  3.38it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  71%|███████▏  | 5/7 [00:01<00:00,  3.70it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  86%|████████▌ | 6/7 [00:01<00:00,  3.94it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 7/7 [00:02<00:00,  3.61it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 7/7 [00:02<00:00,  3.34it/s]
+INFO 11-19 02:21:15 [gpu_model_runner.py:3118] Graph capturing finished in 3 secs, took 0.08 GiB
+INFO 11-19 02:21:15 [gpu_worker.py:391] Free memory on device (14.61/15.92 GiB) on startup. Desired GPU memory utilization is (0.66, 10.51 GiB). Actual usage is 8.57 GiB for weight, 1.21 GiB for peak activation, 0.01 GiB for non-torch memory, and 0.08 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=529101660` to fit into requested memory, or `--kv-cache-memory=4936590336` to fully utilize gpu memory. Current kv cache memory in use is 774468444 bytes.
+INFO 11-19 02:21:15 [core.py:218] init engine (profile, create kv cache, warmup model) took 44.80 seconds
+INFO 11-19 02:21:16 [llm.py:295] Supported_tasks: ('generate',)
+INFO 11-19 02:21:16 [__init__.py:36] No IOProcessor plugins requested by the model
+
+
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+
+
+
+[2026-11-19T02:31:19] lô 12/67 xong 600s (9.4s/item)
+~/miniconda3/envs/sciver-vllm/lib/python3.10/site-packages/PIL/Image.py:3578: DecompressionBombWarning: Image size (92298144 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
+  warnings.warn(
+~/miniconda3/envs/sciver-vllm/lib/python3.10/site-packages/PIL/Image.py:3578: DecompressionBombWarning: Image size (108471917 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
+  warnings.warn(
+[2026-11-19T02:39:23] lô 13/67 xong 484s (7.6s/item)
+~/miniconda3/envs/sciver-vllm/lib/python3.10/site-packages/PIL/Image.py:3578: DecompressionBombWarning: Image size (108470082 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
+  warnings.warn(
+[2026-11-19T02:49:28] lô 14/67 xong 605s (9.5s/item)
+~/miniconda3/envs/sciver-vllm/lib/python3.10/site-packages/PIL/Image.py:1136: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+[2026-11-19T02:59:15] lô 15/67 xong 586s (9.2s/item)
+[2026-11-19T03:09:29] lô 16/67 xong 614s (9.6s/item)
+[2026-11-19T03:18:12] lô 17/67 xong 523s (8.2s/item)
+[2026-11-19T03:24:58] lô 18/67 xong 406s (6.3s/item)
+[2026-11-19T03:34:44] lô 19/67 xong 586s (9.2s/item)
+[2026-11-19T03:34:44] đã chạy 8 lô, còn 48 — thoát để giải phóng RAM
+[rank0]:[W1119 03:34:47.607978830 ProcessGroupNCCL.cpp:1538] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+mô tả biểu đồ: vòng 1 xong 8 lô, mở tiến trình mới
+[2026-11-19T03:35:11] 4260 item {'chart/image': 4243, 'chart/caption_only': 17}
+[2026-11-19T03:35:11] 67 lô, còn 48
+INFO 11-19 03:35:16 [__init__.py:216] Automatically detected platform cuda.
+INFO 11-19 03:35:17 [utils.py:328] non-default args: {'max_model_len': 8192, 'cpu_offload_gb': 7, 'gpu_memory_utilization': 0.66, 'max_num_batched_tokens': 8192, 'max_num_seqs': 16, 'disable_log_stats': True, 'limit_mm_per_prompt': {'image': 1}, 'mm_processor_kwargs': {'min_pixels': 200704, 'max_pixels': 1003520}, 'mm_processor_cache_gb': 0, 'model': 'Qwen/Qwen2.5-VL-7B-Instruct'}
+WARNING 11-19 03:35:17 [__init__.py:554] The global random seed is set to 0. Since VLLM_ENABLE_V1_MULTIPROCESSING is set to False, this may affect the random state of the Python process that launched vLLM.
+INFO 11-19 03:35:24 [__init__.py:742] Resolved architecture: Qwen2_5_VLForConditionalGeneration
+`torch_dtype` is deprecated! Use `dtype` instead!
+INFO 11-19 03:35:24 [__init__.py:1815] Using max model len 8192
+INFO 11-19 03:35:25 [scheduler.py:222] Chunked prefill is enabled with max_num_batched_tokens=8192.
+INFO 11-19 03:35:28 [core.py:76] Initializing a V1 LLM engine (v0.10.2) with config: model='Qwen/Qwen2.5-VL-7B-Instruct', speculative_config=None, tokenizer='Qwen/Qwen2.5-VL-7B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, decoding_config=DecodingConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_backend=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=Qwen/Qwen2.5-VL-7B-Instruct, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=True, pooler_config=None, compilation_config={"level":3,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":["vllm.unified_attention","vllm.unified_attention_with_output","vllm.mamba_mixer2","vllm.mamba_mixer","vllm.short_conv","vllm.linear_attention","vllm.plamo2_mamba_mixer","vllm.gdn_attention"],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"cudagraph_mode":1,"use_cudagraph":true,"cudagraph_num_of_warmups":1,"cudagraph_capture_sizes":[32,24,16,8,4,2,1],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"pass_config":{},"max_capture_size":32,"local_cache_dir":null}
+[W1119 03:35:28.692275772 ProcessGroupNCCL.cpp:981] Warning: TORCH_NCCL_AVOID_RECORD_STREAMS is the default now, this environment variable is thus deprecated. (function operator())
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+INFO 11-19 03:35:28 [parallel_state.py:1165] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+WARNING 11-19 03:35:28 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+
+
+WARNING 11-19 03:35:32 [profiling.py:280] The sequence length (8192) is smaller than the pre-defined worst-case total number of multimodal tokens (8575). This may cause certain multi-modal inputs to fail during inference. To avoid this, you should increase `max_model_len` or reduce `mm_counts`.
+INFO 11-19 03:35:32 [gpu_model_runner.py:2338] Starting to load model Qwen/Qwen2.5-VL-7B-Instruct...
+INFO 11-19 03:35:32 [gpu_model_runner.py:2370] Loading model from scratch...
+INFO 11-19 03:35:32 [cuda.py:362] Using Flash Attention backend on V1 engine.
+INFO 11-19 03:35:40 [weight_utils.py:348] Using model weights format ['*.safetensors']
+
+Loading safetensors checkpoint shards:   0% Completed | 0/5 [00:00<?, ?it/s]
+
+Loading safetensors checkpoint shards:  20% Completed | 1/5 [00:04<00:16,  4.25s/it]
+
+Loading safetensors checkpoint shards:  40% Completed | 2/5 [00:19<00:31, 10.55s/it]
+
+Loading safetensors checkpoint shards:  60% Completed | 3/5 [00:21<00:13,  6.94s/it]
+
+Loading safetensors checkpoint shards:  80% Completed | 4/5 [00:35<00:09,  9.49s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 5/5 [00:44<00:00,  9.51s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 5/5 [00:44<00:00,  8.96s/it]
+
+INFO 11-19 03:36:25 [default_loader.py:268] Loading weights took 43.38 seconds
+INFO 11-19 03:36:30 [gpu_model_runner.py:2392] Model loading took 8.5672 GiB and 51.580290 seconds
+INFO 11-19 03:36:32 [gpu_model_runner.py:3000] Encoder cache will be initialized with a budget of 8192 tokens, and profiled with 1 video items of the maximum feature size.
+INFO 11-19 03:36:42 [backends.py:539] Using cache directory: ~/.cache/vllm/torch_compile_cache/3e3a624b63/rank_0_0/backbone for vLLM's torch.compile
+INFO 11-19 03:36:42 [backends.py:550] Dynamo bytecode transform time: 3.14 s
+INFO 11-19 03:36:44 [backends.py:161] Directly load the compiled graph(s) for dynamic shape from the cache, took 1.712 s
+INFO 11-19 03:36:44 [monitor.py:34] torch.compile takes 3.14 s in total
+INFO 11-19 03:37:11 [gpu_worker.py:298] Available KV cache memory: 0.72 GiB
+INFO 11-19 03:37:12 [kv_cache_utils.py:864] GPU KV cache size: 13,504 tokens
+INFO 11-19 03:37:12 [kv_cache_utils.py:868] Maximum concurrency for 8,192 tokens per request: 1.65x
+
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   0%|          | 0/7 [00:00<?, ?it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  14%|█▍        | 1/7 [00:00<00:02,  2.81it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  29%|██▊       | 2/7 [00:00<00:01,  2.58it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  43%|████▎     | 3/7 [00:00<00:01,  3.23it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  57%|█████▋    | 4/7 [00:01<00:00,  3.66it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  71%|███████▏  | 5/7 [00:01<00:00,  3.96it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  86%|████████▌ | 6/7 [00:01<00:00,  4.16it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 7/7 [00:02<00:00,  2.93it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 7/7 [00:02<00:00,  3.21it/s]
+INFO 11-19 03:37:14 [gpu_model_runner.py:3118] Graph capturing finished in 3 secs, took 0.08 GiB
+INFO 11-19 03:37:14 [gpu_worker.py:391] Free memory on device (14.61/15.92 GiB) on startup. Desired GPU memory utilization is (0.66, 10.51 GiB). Actual usage is 8.57 GiB for weight, 1.21 GiB for peak activation, 0.01 GiB for non-torch memory, and 0.08 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=529101660` to fit into requested memory, or `--kv-cache-memory=4936590336` to fully utilize gpu memory. Current kv cache memory in use is 774468444 bytes.
+INFO 11-19 03:37:15 [core.py:218] init engine (profile, create kv cache, warmup model) took 44.55 seconds
+INFO 11-19 03:37:15 [llm.py:295] Supported_tasks: ('generate',)
+INFO 11-19 03:37:15 [__init__.py:36] No IOProcessor plugins requested by the model
+
+
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+
+
+
+[2026-11-19T03:43:44] lô 20/67 xong 385s (6.0s/item)
+[2026-11-19T03:52:44] lô 21/67 xong 539s (8.4s/item)
+== BẮT ĐẦU 2026-11-19T13:33:50+07:00
+[2026-11-19T13:33:52] 4260 item {'chart/image': 4243, 'chart/caption_only': 17}
+[2026-11-19T13:33:52] 67 lô, còn 46
+INFO 11-19 13:33:58 [__init__.py:216] Automatically detected platform cuda.
+INFO 11-19 13:33:59 [utils.py:328] non-default args: {'max_model_len': 8192, 'cpu_offload_gb': 7, 'gpu_memory_utilization': 0.66, 'max_num_batched_tokens': 8192, 'max_num_seqs': 16, 'disable_log_stats': True, 'limit_mm_per_prompt': {'image': 1}, 'mm_processor_kwargs': {'min_pixels': 200704, 'max_pixels': 1003520}, 'mm_processor_cache_gb': 0, 'model': 'Qwen/Qwen2.5-VL-7B-Instruct'}
+WARNING 11-19 13:33:59 [__init__.py:554] The global random seed is set to 0. Since VLLM_ENABLE_V1_MULTIPROCESSING is set to False, this may affect the random state of the Python process that launched vLLM.
+INFO 11-19 13:34:07 [__init__.py:742] Resolved architecture: Qwen2_5_VLForConditionalGeneration
+`torch_dtype` is deprecated! Use `dtype` instead!
+INFO 11-19 13:34:07 [__init__.py:1815] Using max model len 8192
+INFO 11-19 13:34:08 [scheduler.py:222] Chunked prefill is enabled with max_num_batched_tokens=8192.
+INFO 11-19 13:34:11 [core.py:76] Initializing a V1 LLM engine (v0.10.2) with config: model='Qwen/Qwen2.5-VL-7B-Instruct', speculative_config=None, tokenizer='Qwen/Qwen2.5-VL-7B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, decoding_config=DecodingConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_backend=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=Qwen/Qwen2.5-VL-7B-Instruct, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=True, pooler_config=None, compilation_config={"level":3,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":["vllm.unified_attention","vllm.unified_attention_with_output","vllm.mamba_mixer2","vllm.mamba_mixer","vllm.short_conv","vllm.linear_attention","vllm.plamo2_mamba_mixer","vllm.gdn_attention"],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"cudagraph_mode":1,"use_cudagraph":true,"cudagraph_num_of_warmups":1,"cudagraph_capture_sizes":[32,24,16,8,4,2,1],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"pass_config":{},"max_capture_size":32,"local_cache_dir":null}
+[W1119 13:34:12.877784954 ProcessGroupNCCL.cpp:981] Warning: TORCH_NCCL_AVOID_RECORD_STREAMS is the default now, this environment variable is thus deprecated. (function operator())
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+INFO 11-19 13:34:12 [parallel_state.py:1165] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+WARNING 11-19 13:34:12 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+
+
+WARNING 11-19 13:34:15 [profiling.py:280] The sequence length (8192) is smaller than the pre-defined worst-case total number of multimodal tokens (8575). This may cause certain multi-modal inputs to fail during inference. To avoid this, you should increase `max_model_len` or reduce `mm_counts`.
+INFO 11-19 13:34:15 [gpu_model_runner.py:2338] Starting to load model Qwen/Qwen2.5-VL-7B-Instruct...
+INFO 11-19 13:34:16 [gpu_model_runner.py:2370] Loading model from scratch...
+INFO 11-19 13:34:16 [cuda.py:362] Using Flash Attention backend on V1 engine.
+INFO 11-19 13:34:24 [weight_utils.py:348] Using model weights format ['*.safetensors']
+
+Loading safetensors checkpoint shards:   0% Completed | 0/5 [00:00<?, ?it/s]
+
+Loading safetensors checkpoint shards:  20% Completed | 1/5 [00:06<00:24,  6.11s/it]
+
+Loading safetensors checkpoint shards:  40% Completed | 2/5 [00:24<00:39, 13.24s/it]
+
+Loading safetensors checkpoint shards:  60% Completed | 3/5 [00:26<00:16,  8.00s/it]
+
+Loading safetensors checkpoint shards:  80% Completed | 4/5 [00:33<00:07,  7.78s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 5/5 [00:41<00:00,  7.74s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 5/5 [00:41<00:00,  8.24s/it]
+
+INFO 11-19 13:35:06 [default_loader.py:268] Loading weights took 39.92 seconds
+INFO 11-19 13:35:09 [gpu_model_runner.py:2392] Model loading took 8.5672 GiB and 49.069810 seconds
+INFO 11-19 13:35:09 [gpu_model_runner.py:3000] Encoder cache will be initialized with a budget of 8192 tokens, and profiled with 1 video items of the maximum feature size.
+INFO 11-19 13:35:20 [backends.py:539] Using cache directory: ~/.cache/vllm/torch_compile_cache/3e3a624b63/rank_0_0/backbone for vLLM's torch.compile
+INFO 11-19 13:35:20 [backends.py:550] Dynamo bytecode transform time: 3.19 s
+INFO 11-19 13:35:22 [backends.py:161] Directly load the compiled graph(s) for dynamic shape from the cache, took 1.659 s
+INFO 11-19 13:35:22 [monitor.py:34] torch.compile takes 3.19 s in total
+INFO 11-19 13:35:59 [gpu_worker.py:298] Available KV cache memory: 0.72 GiB
+INFO 11-19 13:35:59 [kv_cache_utils.py:864] GPU KV cache size: 13,504 tokens
+INFO 11-19 13:35:59 [kv_cache_utils.py:868] Maximum concurrency for 8,192 tokens per request: 1.65x
+
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   0%|          | 0/7 [00:00<?, ?it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  14%|█▍        | 1/7 [00:00<00:02,  2.06it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  29%|██▊       | 2/7 [00:01<00:02,  1.87it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  43%|████▎     | 3/7 [00:01<00:01,  2.40it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  57%|█████▋    | 4/7 [00:01<00:01,  2.77it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  71%|███████▏  | 5/7 [00:01<00:00,  3.04it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  86%|████████▌ | 6/7 [00:02<00:00,  3.22it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 7/7 [00:02<00:00,  2.88it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 7/7 [00:02<00:00,  2.72it/s]
+INFO 11-19 13:36:02 [gpu_model_runner.py:3118] Graph capturing finished in 3 secs, took 0.08 GiB
+INFO 11-19 13:36:02 [gpu_worker.py:391] Free memory on device (14.61/15.92 GiB) on startup. Desired GPU memory utilization is (0.66, 10.51 GiB). Actual usage is 8.57 GiB for weight, 1.21 GiB for peak activation, 0.01 GiB for non-torch memory, and 0.08 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=529101660` to fit into requested memory, or `--kv-cache-memory=4936590336` to fully utilize gpu memory. Current kv cache memory in use is 774468444 bytes.
+INFO 11-19 13:36:02 [core.py:218] init engine (profile, create kv cache, warmup model) took 53.38 seconds
+INFO 11-19 13:36:03 [llm.py:295] Supported_tasks: ('generate',)
+INFO 11-19 13:36:03 [__init__.py:36] No IOProcessor plugins requested by the model
+
+
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+
+
+
+[2026-11-19T13:46:48] lô 22/67 xong 642s (10.0s/item)
+== BẮT ĐẦU 2026-11-19T14:04:46+07:00
+[2026-11-19T14:04:49] 4260 item {'chart/image': 4243, 'chart/caption_only': 17}
+[2026-11-19T14:04:49] 67 lô, còn 45
+INFO 11-19 14:04:54 [__init__.py:216] Automatically detected platform cuda.
+INFO 11-19 14:04:55 [utils.py:328] non-default args: {'max_model_len': 8192, 'cpu_offload_gb': 7, 'gpu_memory_utilization': 0.66, 'max_num_batched_tokens': 8192, 'max_num_seqs': 16, 'disable_log_stats': True, 'limit_mm_per_prompt': {'image': 1}, 'mm_processor_kwargs': {'min_pixels': 200704, 'max_pixels': 1003520}, 'mm_processor_cache_gb': 0, 'model': 'Qwen/Qwen2.5-VL-7B-Instruct'}
+WARNING 11-19 14:04:55 [__init__.py:554] The global random seed is set to 0. Since VLLM_ENABLE_V1_MULTIPROCESSING is set to False, this may affect the random state of the Python process that launched vLLM.
+INFO 11-19 14:05:02 [__init__.py:742] Resolved architecture: Qwen2_5_VLForConditionalGeneration
+`torch_dtype` is deprecated! Use `dtype` instead!
+INFO 11-19 14:05:02 [__init__.py:1815] Using max model len 8192
+INFO 11-19 14:05:02 [scheduler.py:222] Chunked prefill is enabled with max_num_batched_tokens=8192.
+INFO 11-19 14:05:05 [core.py:76] Initializing a V1 LLM engine (v0.10.2) with config: model='Qwen/Qwen2.5-VL-7B-Instruct', speculative_config=None, tokenizer='Qwen/Qwen2.5-VL-7B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, decoding_config=DecodingConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_backend=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=Qwen/Qwen2.5-VL-7B-Instruct, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=True, pooler_config=None, compilation_config={"level":3,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":["vllm.unified_attention","vllm.unified_attention_with_output","vllm.mamba_mixer2","vllm.mamba_mixer","vllm.short_conv","vllm.linear_attention","vllm.plamo2_mamba_mixer","vllm.gdn_attention"],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"cudagraph_mode":1,"use_cudagraph":true,"cudagraph_num_of_warmups":1,"cudagraph_capture_sizes":[32,24,16,8,4,2,1],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"pass_config":{},"max_capture_size":32,"local_cache_dir":null}
+[W1119 14:05:06.959364155 ProcessGroupNCCL.cpp:981] Warning: TORCH_NCCL_AVOID_RECORD_STREAMS is the default now, this environment variable is thus deprecated. (function operator())
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+INFO 11-19 14:05:06 [parallel_state.py:1165] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+WARNING 11-19 14:05:06 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+
+
+WARNING 11-19 14:05:10 [profiling.py:280] The sequence length (8192) is smaller than the pre-defined worst-case total number of multimodal tokens (8575). This may cause certain multi-modal inputs to fail during inference. To avoid this, you should increase `max_model_len` or reduce `mm_counts`.
+INFO 11-19 14:05:10 [gpu_model_runner.py:2338] Starting to load model Qwen/Qwen2.5-VL-7B-Instruct...
+INFO 11-19 14:05:10 [gpu_model_runner.py:2370] Loading model from scratch...
+INFO 11-19 14:05:10 [cuda.py:362] Using Flash Attention backend on V1 engine.
+INFO 11-19 14:05:20 [weight_utils.py:348] Using model weights format ['*.safetensors']
+
+Loading safetensors checkpoint shards:   0% Completed | 0/5 [00:00<?, ?it/s]
+
+Loading safetensors checkpoint shards:  20% Completed | 1/5 [00:30<02:00, 30.01s/it]
+
+Loading safetensors checkpoint shards:  40% Completed | 2/5 [01:30<02:23, 47.71s/it]
+
+Loading safetensors checkpoint shards:  60% Completed | 3/5 [01:39<01:00, 30.43s/it]
+
+Loading safetensors checkpoint shards:  80% Completed | 4/5 [01:58<00:25, 25.59s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 5/5 [02:29<00:00, 27.62s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 5/5 [02:29<00:00, 29.87s/it]
+
+INFO 11-19 14:07:50 [default_loader.py:268] Loading weights took 144.87 seconds
+INFO 11-19 14:07:54 [gpu_model_runner.py:2392] Model loading took 8.5672 GiB and 154.017290 seconds
+INFO 11-19 14:07:54 [gpu_model_runner.py:3000] Encoder cache will be initialized with a budget of 8192 tokens, and profiled with 1 video items of the maximum feature size.
+INFO 11-19 14:08:21 [backends.py:539] Using cache directory: ~/.cache/vllm/torch_compile_cache/3e3a624b63/rank_0_0/backbone for vLLM's torch.compile
+INFO 11-19 14:08:21 [backends.py:550] Dynamo bytecode transform time: 7.84 s
+INFO 11-19 14:08:24 [backends.py:161] Directly load the compiled graph(s) for dynamic shape from the cache, took 3.282 s
+INFO 11-19 14:08:25 [monitor.py:34] torch.compile takes 7.84 s in total
+INFO 11-19 14:08:56 [gpu_worker.py:298] Available KV cache memory: 0.72 GiB
+INFO 11-19 14:08:56 [kv_cache_utils.py:864] GPU KV cache size: 13,504 tokens
+INFO 11-19 14:08:56 [kv_cache_utils.py:868] Maximum concurrency for 8,192 tokens per request: 1.65x
+
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   0%|          | 0/7 [00:00<?, ?it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  14%|█▍        | 1/7 [00:00<00:03,  2.00it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  29%|██▊       | 2/7 [00:01<00:02,  1.93it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  43%|████▎     | 3/7 [00:01<00:01,  2.55it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  57%|█████▋    | 4/7 [00:01<00:00,  3.00it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  71%|███████▏  | 5/7 [00:01<00:00,  3.31it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  86%|████████▌ | 6/7 [00:02<00:00,  3.56it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 7/7 [00:02<00:00,  3.10it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 7/7 [00:02<00:00,  2.90it/s]
+INFO 11-19 14:08:59 [gpu_model_runner.py:3118] Graph capturing finished in 3 secs, took 0.08 GiB
+INFO 11-19 14:08:59 [gpu_worker.py:391] Free memory on device (14.61/15.92 GiB) on startup. Desired GPU memory utilization is (0.66, 10.51 GiB). Actual usage is 8.57 GiB for weight, 1.21 GiB for peak activation, 0.01 GiB for non-torch memory, and 0.08 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=529101660` to fit into requested memory, or `--kv-cache-memory=4936590336` to fully utilize gpu memory. Current kv cache memory in use is 774468444 bytes.
+INFO 11-19 14:08:59 [core.py:218] init engine (profile, create kv cache, warmup model) took 65.76 seconds
+INFO 11-19 14:09:00 [llm.py:295] Supported_tasks: ('generate',)
+INFO 11-19 14:09:00 [__init__.py:36] No IOProcessor plugins requested by the model
+
+
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+
+
+
+[2026-11-19T14:17:17] lô 23/67 xong 492s (7.7s/item)
+[2026-11-19T14:26:09] lô 24/67 xong 533s (8.3s/item)
+[2026-11-19T14:35:37] lô 25/67 xong 567s (8.9s/item)
+[2026-11-19T14:45:59] lô 26/67 xong 622s (9.7s/item)
+[2026-11-19T14:55:07] lô 27/67 xong 549s (8.6s/item)
+[2026-11-19T15:04:44] lô 28/67 xong 577s (9.0s/item)
+[2026-11-19T15:17:04] lô 29/67 xong 740s (11.6s/item)
+[2026-11-19T15:29:36] lô 30/67 xong 751s (11.7s/item)
+[2026-11-19T15:29:36] đã chạy 8 lô, còn 37 — thoát để giải phóng RAM
+[rank0]:[W1119 15:29:39.560584320 ProcessGroupNCCL.cpp:1538] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+mô tả biểu đồ: vòng 1 xong 8 lô, mở tiến trình mới
+[2026-11-19T15:30:02] 4260 item {'chart/image': 4243, 'chart/caption_only': 17}
+[2026-11-19T15:30:02] 67 lô, còn 37
+INFO 11-19 15:30:07 [__init__.py:216] Automatically detected platform cuda.
+INFO 11-19 15:30:08 [utils.py:328] non-default args: {'max_model_len': 8192, 'cpu_offload_gb': 7, 'gpu_memory_utilization': 0.66, 'max_num_batched_tokens': 8192, 'max_num_seqs': 16, 'disable_log_stats': True, 'limit_mm_per_prompt': {'image': 1}, 'mm_processor_kwargs': {'min_pixels': 200704, 'max_pixels': 1003520}, 'mm_processor_cache_gb': 0, 'model': 'Qwen/Qwen2.5-VL-7B-Instruct'}
+WARNING 11-19 15:30:08 [__init__.py:554] The global random seed is set to 0. Since VLLM_ENABLE_V1_MULTIPROCESSING is set to False, this may affect the random state of the Python process that launched vLLM.
+INFO 11-19 15:30:13 [__init__.py:742] Resolved architecture: Qwen2_5_VLForConditionalGeneration
+`torch_dtype` is deprecated! Use `dtype` instead!
+INFO 11-19 15:30:13 [__init__.py:1815] Using max model len 8192
+INFO 11-19 15:30:14 [scheduler.py:222] Chunked prefill is enabled with max_num_batched_tokens=8192.
+INFO 11-19 15:30:17 [core.py:76] Initializing a V1 LLM engine (v0.10.2) with config: model='Qwen/Qwen2.5-VL-7B-Instruct', speculative_config=None, tokenizer='Qwen/Qwen2.5-VL-7B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, decoding_config=DecodingConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_backend=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=Qwen/Qwen2.5-VL-7B-Instruct, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=True, pooler_config=None, compilation_config={"level":3,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":["vllm.unified_attention","vllm.unified_attention_with_output","vllm.mamba_mixer2","vllm.mamba_mixer","vllm.short_conv","vllm.linear_attention","vllm.plamo2_mamba_mixer","vllm.gdn_attention"],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"cudagraph_mode":1,"use_cudagraph":true,"cudagraph_num_of_warmups":1,"cudagraph_capture_sizes":[32,24,16,8,4,2,1],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"pass_config":{},"max_capture_size":32,"local_cache_dir":null}
+[W1119 15:30:18.420465911 ProcessGroupNCCL.cpp:981] Warning: TORCH_NCCL_AVOID_RECORD_STREAMS is the default now, this environment variable is thus deprecated. (function operator())
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+INFO 11-19 15:30:18 [parallel_state.py:1165] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+WARNING 11-19 15:30:18 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+
+
+WARNING 11-19 15:30:21 [profiling.py:280] The sequence length (8192) is smaller than the pre-defined worst-case total number of multimodal tokens (8575). This may cause certain multi-modal inputs to fail during inference. To avoid this, you should increase `max_model_len` or reduce `mm_counts`.
+INFO 11-19 15:30:21 [gpu_model_runner.py:2338] Starting to load model Qwen/Qwen2.5-VL-7B-Instruct...
+INFO 11-19 15:30:21 [gpu_model_runner.py:2370] Loading model from scratch...
+INFO 11-19 15:30:22 [cuda.py:362] Using Flash Attention backend on V1 engine.
+INFO 11-19 15:30:29 [weight_utils.py:348] Using model weights format ['*.safetensors']
+
+Loading safetensors checkpoint shards:   0% Completed | 0/5 [00:00<?, ?it/s]
+
+Loading safetensors checkpoint shards:  20% Completed | 1/5 [00:09<00:36,  9.17s/it]
+
+Loading safetensors checkpoint shards:  40% Completed | 2/5 [00:21<00:33, 11.29s/it]
+
+Loading safetensors checkpoint shards:  60% Completed | 3/5 [00:22<00:13,  6.51s/it]
+
+Loading safetensors checkpoint shards:  80% Completed | 4/5 [00:26<00:05,  5.48s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 5/5 [00:30<00:00,  4.77s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 5/5 [00:30<00:00,  6.03s/it]
+
+INFO 11-19 15:31:00 [default_loader.py:268] Loading weights took 27.32 seconds
+INFO 11-19 15:31:03 [gpu_model_runner.py:2392] Model loading took 8.5672 GiB and 35.783738 seconds
+INFO 11-19 15:31:04 [gpu_model_runner.py:3000] Encoder cache will be initialized with a budget of 8192 tokens, and profiled with 1 video items of the maximum feature size.
+INFO 11-19 15:31:15 [backends.py:539] Using cache directory: ~/.cache/vllm/torch_compile_cache/3e3a624b63/rank_0_0/backbone for vLLM's torch.compile
+INFO 11-19 15:31:15 [backends.py:550] Dynamo bytecode transform time: 3.01 s
+INFO 11-19 15:31:17 [backends.py:161] Directly load the compiled graph(s) for dynamic shape from the cache, took 1.620 s
+INFO 11-19 15:31:17 [monitor.py:34] torch.compile takes 3.01 s in total
+INFO 11-19 15:31:43 [gpu_worker.py:298] Available KV cache memory: 0.72 GiB
+INFO 11-19 15:31:44 [kv_cache_utils.py:864] GPU KV cache size: 13,504 tokens
+INFO 11-19 15:31:44 [kv_cache_utils.py:868] Maximum concurrency for 8,192 tokens per request: 1.65x
+
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   0%|          | 0/7 [00:00<?, ?it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  14%|█▍        | 1/7 [00:00<00:02,  2.44it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  29%|██▊       | 2/7 [00:00<00:02,  2.27it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  43%|████▎     | 3/7 [00:01<00:01,  2.88it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  57%|█████▋    | 4/7 [00:01<00:00,  3.29it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  71%|███████▏  | 5/7 [00:01<00:00,  3.58it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  86%|████████▌ | 6/7 [00:01<00:00,  3.78it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 7/7 [00:02<00:00,  3.33it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 7/7 [00:02<00:00,  3.19it/s]
+INFO 11-19 15:31:46 [gpu_model_runner.py:3118] Graph capturing finished in 3 secs, took 0.08 GiB
+INFO 11-19 15:31:46 [gpu_worker.py:391] Free memory on device (14.61/15.92 GiB) on startup. Desired GPU memory utilization is (0.66, 10.51 GiB). Actual usage is 8.57 GiB for weight, 1.21 GiB for peak activation, 0.01 GiB for non-torch memory, and 0.08 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=529101660` to fit into requested memory, or `--kv-cache-memory=4936590336` to fully utilize gpu memory. Current kv cache memory in use is 774468444 bytes.
+INFO 11-19 15:31:46 [core.py:218] init engine (profile, create kv cache, warmup model) took 43.07 seconds
+INFO 11-19 15:31:47 [llm.py:295] Supported_tasks: ('generate',)
+INFO 11-19 15:31:47 [__init__.py:36] No IOProcessor plugins requested by the model
+
+
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+
+
+
+[2026-11-19T15:43:53] lô 31/67 xong 722s (11.3s/item)
+[2026-11-19T15:53:45] lô 32/67 xong 592s (9.2s/item)
+~/miniconda3/envs/sciver-vllm/lib/python3.10/site-packages/PIL/Image.py:1136: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+[2026-11-19T16:04:09] lô 33/67 xong 624s (9.8s/item)
+[2026-11-19T16:13:16] lô 34/67 xong 547s (8.5s/item)
+[2026-11-19T16:22:56] lô 35/67 xong 580s (9.1s/item)
+[2026-11-19T16:33:57] lô 36/67 xong 661s (10.3s/item)
+[2026-11-19T16:45:32] lô 37/67 xong 695s (10.9s/item)
+[2026-11-19T16:54:58] lô 38/67 xong 565s (8.8s/item)
+[2026-11-19T16:54:58] đã chạy 8 lô, còn 29 — thoát để giải phóng RAM
+[rank0]:[W1119 16:55:04.563613696 ProcessGroupNCCL.cpp:1538] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+mô tả biểu đồ: vòng 2 xong 8 lô, mở tiến trình mới
+[2026-11-19T16:55:30] 4260 item {'chart/image': 4243, 'chart/caption_only': 17}
+[2026-11-19T16:55:30] 67 lô, còn 29
+INFO 11-19 16:55:35 [__init__.py:216] Automatically detected platform cuda.
+INFO 11-19 16:55:36 [utils.py:328] non-default args: {'max_model_len': 8192, 'cpu_offload_gb': 7, 'gpu_memory_utilization': 0.66, 'max_num_batched_tokens': 8192, 'max_num_seqs': 16, 'disable_log_stats': True, 'limit_mm_per_prompt': {'image': 1}, 'mm_processor_kwargs': {'min_pixels': 200704, 'max_pixels': 1003520}, 'mm_processor_cache_gb': 0, 'model': 'Qwen/Qwen2.5-VL-7B-Instruct'}
+WARNING 11-19 16:55:36 [__init__.py:554] The global random seed is set to 0. Since VLLM_ENABLE_V1_MULTIPROCESSING is set to False, this may affect the random state of the Python process that launched vLLM.
+INFO 11-19 16:55:43 [__init__.py:742] Resolved architecture: Qwen2_5_VLForConditionalGeneration
+`torch_dtype` is deprecated! Use `dtype` instead!
+INFO 11-19 16:55:43 [__init__.py:1815] Using max model len 8192
+INFO 11-19 16:55:44 [scheduler.py:222] Chunked prefill is enabled with max_num_batched_tokens=8192.
+INFO 11-19 16:55:46 [core.py:76] Initializing a V1 LLM engine (v0.10.2) with config: model='Qwen/Qwen2.5-VL-7B-Instruct', speculative_config=None, tokenizer='Qwen/Qwen2.5-VL-7B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, decoding_config=DecodingConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_backend=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=Qwen/Qwen2.5-VL-7B-Instruct, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=True, pooler_config=None, compilation_config={"level":3,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":["vllm.unified_attention","vllm.unified_attention_with_output","vllm.mamba_mixer2","vllm.mamba_mixer","vllm.short_conv","vllm.linear_attention","vllm.plamo2_mamba_mixer","vllm.gdn_attention"],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"cudagraph_mode":1,"use_cudagraph":true,"cudagraph_num_of_warmups":1,"cudagraph_capture_sizes":[32,24,16,8,4,2,1],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"pass_config":{},"max_capture_size":32,"local_cache_dir":null}
+[W1119 16:55:47.564854704 ProcessGroupNCCL.cpp:981] Warning: TORCH_NCCL_AVOID_RECORD_STREAMS is the default now, this environment variable is thus deprecated. (function operator())
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+INFO 11-19 16:55:47 [parallel_state.py:1165] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+WARNING 11-19 16:55:47 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+
+
+WARNING 11-19 16:55:51 [profiling.py:280] The sequence length (8192) is smaller than the pre-defined worst-case total number of multimodal tokens (8575). This may cause certain multi-modal inputs to fail during inference. To avoid this, you should increase `max_model_len` or reduce `mm_counts`.
+INFO 11-19 16:55:51 [gpu_model_runner.py:2338] Starting to load model Qwen/Qwen2.5-VL-7B-Instruct...
+INFO 11-19 16:55:51 [gpu_model_runner.py:2370] Loading model from scratch...
+INFO 11-19 16:55:51 [cuda.py:362] Using Flash Attention backend on V1 engine.
+INFO 11-19 16:55:59 [weight_utils.py:348] Using model weights format ['*.safetensors']
+
+Loading safetensors checkpoint shards:   0% Completed | 0/5 [00:00<?, ?it/s]
+
+Loading safetensors checkpoint shards:  20% Completed | 1/5 [00:04<00:18,  4.69s/it]
+
+Loading safetensors checkpoint shards:  40% Completed | 2/5 [00:08<00:12,  4.15s/it]
+
+Loading safetensors checkpoint shards:  60% Completed | 3/5 [00:09<00:05,  2.67s/it]
+
+Loading safetensors checkpoint shards:  80% Completed | 4/5 [00:12<00:02,  2.89s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 5/5 [00:17<00:00,  3.73s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 5/5 [00:17<00:00,  3.56s/it]
+
+INFO 11-19 16:56:19 [default_loader.py:268] Loading weights took 17.83 seconds
+INFO 11-19 16:56:20 [gpu_model_runner.py:2392] Model loading took 8.5672 GiB and 26.230685 seconds
+INFO 11-19 16:56:20 [gpu_model_runner.py:3000] Encoder cache will be initialized with a budget of 8192 tokens, and profiled with 1 video items of the maximum feature size.
+INFO 11-19 16:56:31 [backends.py:539] Using cache directory: ~/.cache/vllm/torch_compile_cache/3e3a624b63/rank_0_0/backbone for vLLM's torch.compile
+INFO 11-19 16:56:31 [backends.py:550] Dynamo bytecode transform time: 3.01 s
+INFO 11-19 16:56:35 [backends.py:161] Directly load the compiled graph(s) for dynamic shape from the cache, took 3.358 s
+INFO 11-19 16:56:35 [monitor.py:34] torch.compile takes 3.01 s in total
+INFO 11-19 16:57:02 [gpu_worker.py:298] Available KV cache memory: 0.72 GiB
+INFO 11-19 16:57:02 [kv_cache_utils.py:864] GPU KV cache size: 13,504 tokens
+INFO 11-19 16:57:02 [kv_cache_utils.py:868] Maximum concurrency for 8,192 tokens per request: 1.65x
+
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   0%|          | 0/7 [00:00<?, ?it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  14%|█▍        | 1/7 [00:00<00:02,  2.61it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  29%|██▊       | 2/7 [00:00<00:02,  2.29it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  43%|████▎     | 3/7 [00:01<00:01,  2.93it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  57%|█████▋    | 4/7 [00:01<00:00,  3.35it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  71%|███████▏  | 5/7 [00:01<00:00,  3.66it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  86%|████████▌ | 6/7 [00:01<00:00,  3.87it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 7/7 [00:02<00:00,  3.57it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 7/7 [00:02<00:00,  3.33it/s]
+INFO 11-19 16:57:05 [gpu_model_runner.py:3118] Graph capturing finished in 3 secs, took 0.08 GiB
+INFO 11-19 16:57:05 [gpu_worker.py:391] Free memory on device (14.61/15.92 GiB) on startup. Desired GPU memory utilization is (0.66, 10.51 GiB). Actual usage is 8.57 GiB for weight, 1.21 GiB for peak activation, 0.01 GiB for non-torch memory, and 0.08 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=529101660` to fit into requested memory, or `--kv-cache-memory=4936590336` to fully utilize gpu memory. Current kv cache memory in use is 774468444 bytes.
+INFO 11-19 16:57:05 [core.py:218] init engine (profile, create kv cache, warmup model) took 44.99 seconds
+INFO 11-19 16:57:06 [llm.py:295] Supported_tasks: ('generate',)
+INFO 11-19 16:57:06 [__init__.py:36] No IOProcessor plugins requested by the model
+
+
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+
+
+
+[2026-11-19T17:05:36] lô 39/67 xong 505s (7.9s/item)
+~/miniconda3/envs/sciver-vllm/lib/python3.10/site-packages/PIL/Image.py:1136: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+[2026-11-19T17:14:06] lô 40/67 xong 510s (8.0s/item)
+[2026-11-19T17:24:15] lô 41/67 xong 609s (9.5s/item)
+[2026-11-19T17:34:04] lô 42/67 xong 589s (9.2s/item)
+[2026-11-19T17:41:57] lô 43/67 xong 474s (7.4s/item)
+[2026-11-19T17:50:33] lô 44/67 xong 516s (8.1s/item)
+[2026-11-19T17:59:28] lô 45/67 xong 534s (8.4s/item)
+[2026-11-19T18:08:58] lô 46/67 xong 570s (8.9s/item)
+[2026-11-19T18:08:58] đã chạy 8 lô, còn 21 — thoát để giải phóng RAM
+[rank0]:[W1119 18:09:00.623880365 ProcessGroupNCCL.cpp:1538] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+mô tả biểu đồ: vòng 3 xong 8 lô, mở tiến trình mới
+[2026-11-19T18:09:24] 4260 item {'chart/image': 4243, 'chart/caption_only': 17}
+[2026-11-19T18:09:24] 67 lô, còn 21
+INFO 11-19 18:09:29 [__init__.py:216] Automatically detected platform cuda.
+INFO 11-19 18:09:30 [utils.py:328] non-default args: {'max_model_len': 8192, 'cpu_offload_gb': 7, 'gpu_memory_utilization': 0.66, 'max_num_batched_tokens': 8192, 'max_num_seqs': 16, 'disable_log_stats': True, 'limit_mm_per_prompt': {'image': 1}, 'mm_processor_kwargs': {'min_pixels': 200704, 'max_pixels': 1003520}, 'mm_processor_cache_gb': 0, 'model': 'Qwen/Qwen2.5-VL-7B-Instruct'}
+WARNING 11-19 18:09:30 [__init__.py:554] The global random seed is set to 0. Since VLLM_ENABLE_V1_MULTIPROCESSING is set to False, this may affect the random state of the Python process that launched vLLM.
+INFO 11-19 18:09:36 [__init__.py:742] Resolved architecture: Qwen2_5_VLForConditionalGeneration
+`torch_dtype` is deprecated! Use `dtype` instead!
+INFO 11-19 18:09:36 [__init__.py:1815] Using max model len 8192
+INFO 11-19 18:09:37 [scheduler.py:222] Chunked prefill is enabled with max_num_batched_tokens=8192.
+INFO 11-19 18:09:39 [core.py:76] Initializing a V1 LLM engine (v0.10.2) with config: model='Qwen/Qwen2.5-VL-7B-Instruct', speculative_config=None, tokenizer='Qwen/Qwen2.5-VL-7B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, decoding_config=DecodingConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_backend=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=Qwen/Qwen2.5-VL-7B-Instruct, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=True, pooler_config=None, compilation_config={"level":3,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":["vllm.unified_attention","vllm.unified_attention_with_output","vllm.mamba_mixer2","vllm.mamba_mixer","vllm.short_conv","vllm.linear_attention","vllm.plamo2_mamba_mixer","vllm.gdn_attention"],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"cudagraph_mode":1,"use_cudagraph":true,"cudagraph_num_of_warmups":1,"cudagraph_capture_sizes":[32,24,16,8,4,2,1],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"pass_config":{},"max_capture_size":32,"local_cache_dir":null}
+[W1119 18:09:40.735993600 ProcessGroupNCCL.cpp:981] Warning: TORCH_NCCL_AVOID_RECORD_STREAMS is the default now, this environment variable is thus deprecated. (function operator())
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+INFO 11-19 18:09:40 [parallel_state.py:1165] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+WARNING 11-19 18:09:40 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+
+
+WARNING 11-19 18:09:46 [profiling.py:280] The sequence length (8192) is smaller than the pre-defined worst-case total number of multimodal tokens (8575). This may cause certain multi-modal inputs to fail during inference. To avoid this, you should increase `max_model_len` or reduce `mm_counts`.
+INFO 11-19 18:09:46 [gpu_model_runner.py:2338] Starting to load model Qwen/Qwen2.5-VL-7B-Instruct...
+INFO 11-19 18:09:46 [gpu_model_runner.py:2370] Loading model from scratch...
+INFO 11-19 18:09:46 [cuda.py:362] Using Flash Attention backend on V1 engine.
+INFO 11-19 18:09:53 [weight_utils.py:348] Using model weights format ['*.safetensors']
+
+Loading safetensors checkpoint shards:   0% Completed | 0/5 [00:00<?, ?it/s]
+
+Loading safetensors checkpoint shards:  20% Completed | 1/5 [00:05<00:20,  5.07s/it]
+
+Loading safetensors checkpoint shards:  40% Completed | 2/5 [00:11<00:17,  5.89s/it]
+
+Loading safetensors checkpoint shards:  60% Completed | 3/5 [00:12<00:07,  3.71s/it]
+
+Loading safetensors checkpoint shards:  80% Completed | 4/5 [00:15<00:03,  3.39s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 5/5 [00:24<00:00,  5.47s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 5/5 [00:24<00:00,  4.94s/it]
+
+INFO 11-19 18:10:19 [default_loader.py:268] Loading weights took 22.83 seconds
+INFO 11-19 18:10:20 [gpu_model_runner.py:2392] Model loading took 8.5672 GiB and 30.913991 seconds
+INFO 11-19 18:10:20 [gpu_model_runner.py:3000] Encoder cache will be initialized with a budget of 8192 tokens, and profiled with 1 video items of the maximum feature size.
+INFO 11-19 18:10:31 [backends.py:539] Using cache directory: ~/.cache/vllm/torch_compile_cache/3e3a624b63/rank_0_0/backbone for vLLM's torch.compile
+INFO 11-19 18:10:31 [backends.py:550] Dynamo bytecode transform time: 2.83 s
+INFO 11-19 18:10:33 [backends.py:161] Directly load the compiled graph(s) for dynamic shape from the cache, took 1.588 s
+INFO 11-19 18:10:33 [monitor.py:34] torch.compile takes 2.83 s in total
+INFO 11-19 18:11:02 [gpu_worker.py:298] Available KV cache memory: 0.72 GiB
+INFO 11-19 18:11:02 [kv_cache_utils.py:864] GPU KV cache size: 13,504 tokens
+INFO 11-19 18:11:02 [kv_cache_utils.py:868] Maximum concurrency for 8,192 tokens per request: 1.65x
+
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   0%|          | 0/7 [00:00<?, ?it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  14%|█▍        | 1/7 [00:00<00:02,  2.58it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  29%|██▊       | 2/7 [00:00<00:02,  2.36it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  43%|████▎     | 3/7 [00:01<00:01,  3.01it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  57%|█████▋    | 4/7 [00:01<00:00,  3.44it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  71%|███████▏  | 5/7 [00:01<00:00,  3.72it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  86%|████████▌ | 6/7 [00:01<00:00,  3.96it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 7/7 [00:02<00:00,  3.56it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 7/7 [00:02<00:00,  3.37it/s]
+INFO 11-19 18:11:05 [gpu_model_runner.py:3118] Graph capturing finished in 3 secs, took 0.08 GiB
+INFO 11-19 18:11:05 [gpu_worker.py:391] Free memory on device (14.61/15.92 GiB) on startup. Desired GPU memory utilization is (0.66, 10.51 GiB). Actual usage is 8.57 GiB for weight, 1.21 GiB for peak activation, 0.01 GiB for non-torch memory, and 0.08 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=529101660` to fit into requested memory, or `--kv-cache-memory=4936590336` to fully utilize gpu memory. Current kv cache memory in use is 774468444 bytes.
+INFO 11-19 18:11:05 [core.py:218] init engine (profile, create kv cache, warmup model) took 45.02 seconds
+INFO 11-19 18:11:06 [llm.py:295] Supported_tasks: ('generate',)
+INFO 11-19 18:11:06 [__init__.py:36] No IOProcessor plugins requested by the model
+
+
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+
+
+
+[2026-11-19T18:21:12] lô 47/67 xong 602s (9.4s/item)
+[2026-11-19T18:31:50] lô 48/67 xong 639s (10.0s/item)
+[2026-11-19T18:41:10] lô 49/67 xong 560s (8.7s/item)
+[2026-11-19T18:50:07] lô 50/67 xong 537s (8.4s/item)
+[2026-11-19T19:00:05] lô 51/67 xong 598s (9.3s/item)
+[2026-11-19T19:09:54] lô 52/67 xong 589s (9.2s/item)
+~/miniconda3/envs/sciver-vllm/lib/python3.10/site-packages/PIL/Image.py:3578: DecompressionBombWarning: Image size (107434016 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
+  warnings.warn(
+~/miniconda3/envs/sciver-vllm/lib/python3.10/site-packages/PIL/Image.py:3578: DecompressionBombWarning: Image size (105785656 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
+  warnings.warn(
+[2026-11-19T19:19:24] lô 53/67 xong 570s (8.9s/item)
+[2026-11-19T19:28:49] lô 54/67 xong 566s (8.8s/item)
+[2026-11-19T19:28:49] đã chạy 8 lô, còn 13 — thoát để giải phóng RAM
+[rank0]:[W1119 19:28:55.578356524 ProcessGroupNCCL.cpp:1538] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+mô tả biểu đồ: vòng 4 xong 8 lô, mở tiến trình mới
+[2026-11-19T19:29:20] 4260 item {'chart/image': 4243, 'chart/caption_only': 17}
+[2026-11-19T19:29:20] 67 lô, còn 13
+INFO 11-19 19:29:25 [__init__.py:216] Automatically detected platform cuda.
+INFO 11-19 19:29:26 [utils.py:328] non-default args: {'max_model_len': 8192, 'cpu_offload_gb': 7, 'gpu_memory_utilization': 0.66, 'max_num_batched_tokens': 8192, 'max_num_seqs': 16, 'disable_log_stats': True, 'limit_mm_per_prompt': {'image': 1}, 'mm_processor_kwargs': {'min_pixels': 200704, 'max_pixels': 1003520}, 'mm_processor_cache_gb': 0, 'model': 'Qwen/Qwen2.5-VL-7B-Instruct'}
+WARNING 11-19 19:29:26 [__init__.py:554] The global random seed is set to 0. Since VLLM_ENABLE_V1_MULTIPROCESSING is set to False, this may affect the random state of the Python process that launched vLLM.
+INFO 11-19 19:29:33 [__init__.py:742] Resolved architecture: Qwen2_5_VLForConditionalGeneration
+`torch_dtype` is deprecated! Use `dtype` instead!
+INFO 11-19 19:29:33 [__init__.py:1815] Using max model len 8192
+INFO 11-19 19:29:33 [scheduler.py:222] Chunked prefill is enabled with max_num_batched_tokens=8192.
+INFO 11-19 19:29:36 [core.py:76] Initializing a V1 LLM engine (v0.10.2) with config: model='Qwen/Qwen2.5-VL-7B-Instruct', speculative_config=None, tokenizer='Qwen/Qwen2.5-VL-7B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, decoding_config=DecodingConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_backend=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=Qwen/Qwen2.5-VL-7B-Instruct, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=True, pooler_config=None, compilation_config={"level":3,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":["vllm.unified_attention","vllm.unified_attention_with_output","vllm.mamba_mixer2","vllm.mamba_mixer","vllm.short_conv","vllm.linear_attention","vllm.plamo2_mamba_mixer","vllm.gdn_attention"],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"cudagraph_mode":1,"use_cudagraph":true,"cudagraph_num_of_warmups":1,"cudagraph_capture_sizes":[32,24,16,8,4,2,1],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"pass_config":{},"max_capture_size":32,"local_cache_dir":null}
+[W1119 19:29:37.735069697 ProcessGroupNCCL.cpp:981] Warning: TORCH_NCCL_AVOID_RECORD_STREAMS is the default now, this environment variable is thus deprecated. (function operator())
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+INFO 11-19 19:29:37 [parallel_state.py:1165] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+WARNING 11-19 19:29:37 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+
+
+WARNING 11-19 19:29:40 [profiling.py:280] The sequence length (8192) is smaller than the pre-defined worst-case total number of multimodal tokens (8575). This may cause certain multi-modal inputs to fail during inference. To avoid this, you should increase `max_model_len` or reduce `mm_counts`.
+INFO 11-19 19:29:40 [gpu_model_runner.py:2338] Starting to load model Qwen/Qwen2.5-VL-7B-Instruct...
+INFO 11-19 19:29:41 [gpu_model_runner.py:2370] Loading model from scratch...
+INFO 11-19 19:29:41 [cuda.py:362] Using Flash Attention backend on V1 engine.
+INFO 11-19 19:29:50 [weight_utils.py:348] Using model weights format ['*.safetensors']
+
+Loading safetensors checkpoint shards:   0% Completed | 0/5 [00:00<?, ?it/s]
+
+Loading safetensors checkpoint shards:  20% Completed | 1/5 [00:02<00:10,  2.73s/it]
+
+Loading safetensors checkpoint shards:  40% Completed | 2/5 [00:08<00:13,  4.59s/it]
+
+Loading safetensors checkpoint shards:  60% Completed | 3/5 [00:10<00:06,  3.30s/it]
+
+Loading safetensors checkpoint shards:  80% Completed | 4/5 [00:15<00:03,  3.86s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 5/5 [00:24<00:00,  5.72s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 5/5 [00:24<00:00,  4.83s/it]
+
+INFO 11-19 19:30:15 [default_loader.py:268] Loading weights took 24.15 seconds
+INFO 11-19 19:30:21 [gpu_model_runner.py:2392] Model loading took 8.5672 GiB and 32.029054 seconds
+INFO 11-19 19:30:21 [gpu_model_runner.py:3000] Encoder cache will be initialized with a budget of 8192 tokens, and profiled with 1 video items of the maximum feature size.
+INFO 11-19 19:30:31 [backends.py:539] Using cache directory: ~/.cache/vllm/torch_compile_cache/3e3a624b63/rank_0_0/backbone for vLLM's torch.compile
+INFO 11-19 19:30:31 [backends.py:550] Dynamo bytecode transform time: 3.11 s
+INFO 11-19 19:30:33 [backends.py:161] Directly load the compiled graph(s) for dynamic shape from the cache, took 1.773 s
+INFO 11-19 19:30:34 [monitor.py:34] torch.compile takes 3.11 s in total
+INFO 11-19 19:31:03 [gpu_worker.py:298] Available KV cache memory: 0.72 GiB
+INFO 11-19 19:31:03 [kv_cache_utils.py:864] GPU KV cache size: 13,504 tokens
+INFO 11-19 19:31:03 [kv_cache_utils.py:868] Maximum concurrency for 8,192 tokens per request: 1.65x
+
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   0%|          | 0/7 [00:00<?, ?it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  14%|█▍        | 1/7 [00:00<00:02,  2.49it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  29%|██▊       | 2/7 [00:00<00:02,  2.28it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  43%|████▎     | 3/7 [00:01<00:01,  2.94it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  57%|█████▋    | 4/7 [00:01<00:00,  3.38it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  71%|███████▏  | 5/7 [00:01<00:00,  3.67it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  86%|████████▌ | 6/7 [00:01<00:00,  3.92it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 7/7 [00:02<00:00,  3.61it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 7/7 [00:02<00:00,  3.35it/s]
+INFO 11-19 19:31:05 [gpu_model_runner.py:3118] Graph capturing finished in 3 secs, took 0.08 GiB
+INFO 11-19 19:31:05 [gpu_worker.py:391] Free memory on device (14.61/15.92 GiB) on startup. Desired GPU memory utilization is (0.66, 10.51 GiB). Actual usage is 8.57 GiB for weight, 1.21 GiB for peak activation, 0.01 GiB for non-torch memory, and 0.08 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=529101660` to fit into requested memory, or `--kv-cache-memory=4936590336` to fully utilize gpu memory. Current kv cache memory in use is 774468444 bytes.
+INFO 11-19 19:31:06 [core.py:218] init engine (profile, create kv cache, warmup model) took 44.79 seconds
+INFO 11-19 19:31:06 [llm.py:295] Supported_tasks: ('generate',)
+INFO 11-19 19:31:06 [__init__.py:36] No IOProcessor plugins requested by the model
+
+
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+
+
+
+[2026-11-19T19:41:11] lô 55/67 xong 601s (9.4s/item)
+~/miniconda3/envs/sciver-vllm/lib/python3.10/site-packages/PIL/Image.py:1136: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+[2026-11-19T19:51:04] lô 56/67 xong 593s (9.3s/item)
+[2026-11-19T20:02:00] lô 57/67 xong 655s (10.2s/item)
+[2026-11-19T20:11:56] lô 58/67 xong 596s (9.3s/item)
+[2026-11-19T20:20:38] lô 59/67 xong 522s (8.1s/item)
+[2026-11-19T20:27:25] lô 60/67 xong 408s (6.4s/item)
+[2026-11-19T20:35:01] lô 61/67 xong 456s (7.1s/item)
+[2026-11-19T20:44:49] lô 62/67 xong 588s (9.2s/item)
+[2026-11-19T20:44:49] đã chạy 8 lô, còn 5 — thoát để giải phóng RAM
+[rank0]:[W1119 20:44:52.260829535 ProcessGroupNCCL.cpp:1538] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+mô tả biểu đồ: vòng 5 xong 8 lô, mở tiến trình mới
+[2026-11-19T20:45:17] 4260 item {'chart/image': 4243, 'chart/caption_only': 17}
+[2026-11-19T20:45:17] 67 lô, còn 5
+INFO 11-19 20:45:25 [__init__.py:216] Automatically detected platform cuda.
+INFO 11-19 20:45:26 [utils.py:328] non-default args: {'max_model_len': 8192, 'cpu_offload_gb': 7, 'gpu_memory_utilization': 0.66, 'max_num_batched_tokens': 8192, 'max_num_seqs': 16, 'disable_log_stats': True, 'limit_mm_per_prompt': {'image': 1}, 'mm_processor_kwargs': {'min_pixels': 200704, 'max_pixels': 1003520}, 'mm_processor_cache_gb': 0, 'model': 'Qwen/Qwen2.5-VL-7B-Instruct'}
+WARNING 11-19 20:45:26 [__init__.py:554] The global random seed is set to 0. Since VLLM_ENABLE_V1_MULTIPROCESSING is set to False, this may affect the random state of the Python process that launched vLLM.
+INFO 11-19 20:45:32 [__init__.py:742] Resolved architecture: Qwen2_5_VLForConditionalGeneration
+`torch_dtype` is deprecated! Use `dtype` instead!
+INFO 11-19 20:45:32 [__init__.py:1815] Using max model len 8192
+INFO 11-19 20:45:33 [scheduler.py:222] Chunked prefill is enabled with max_num_batched_tokens=8192.
+INFO 11-19 20:45:36 [core.py:76] Initializing a V1 LLM engine (v0.10.2) with config: model='Qwen/Qwen2.5-VL-7B-Instruct', speculative_config=None, tokenizer='Qwen/Qwen2.5-VL-7B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, decoding_config=DecodingConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_backend=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=Qwen/Qwen2.5-VL-7B-Instruct, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=True, pooler_config=None, compilation_config={"level":3,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":["vllm.unified_attention","vllm.unified_attention_with_output","vllm.mamba_mixer2","vllm.mamba_mixer","vllm.short_conv","vllm.linear_attention","vllm.plamo2_mamba_mixer","vllm.gdn_attention"],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"cudagraph_mode":1,"use_cudagraph":true,"cudagraph_num_of_warmups":1,"cudagraph_capture_sizes":[32,24,16,8,4,2,1],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"pass_config":{},"max_capture_size":32,"local_cache_dir":null}
+[W1119 20:45:37.633365568 ProcessGroupNCCL.cpp:981] Warning: TORCH_NCCL_AVOID_RECORD_STREAMS is the default now, this environment variable is thus deprecated. (function operator())
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+INFO 11-19 20:45:37 [parallel_state.py:1165] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+WARNING 11-19 20:45:37 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+
+
+WARNING 11-19 20:45:40 [profiling.py:280] The sequence length (8192) is smaller than the pre-defined worst-case total number of multimodal tokens (8575). This may cause certain multi-modal inputs to fail during inference. To avoid this, you should increase `max_model_len` or reduce `mm_counts`.
+INFO 11-19 20:45:40 [gpu_model_runner.py:2338] Starting to load model Qwen/Qwen2.5-VL-7B-Instruct...
+INFO 11-19 20:45:40 [gpu_model_runner.py:2370] Loading model from scratch...
+INFO 11-19 20:45:41 [cuda.py:362] Using Flash Attention backend on V1 engine.
+INFO 11-19 20:45:48 [weight_utils.py:348] Using model weights format ['*.safetensors']
+
+Loading safetensors checkpoint shards:   0% Completed | 0/5 [00:00<?, ?it/s]
+
+Loading safetensors checkpoint shards:  20% Completed | 1/5 [00:04<00:16,  4.15s/it]
+
+Loading safetensors checkpoint shards:  40% Completed | 2/5 [00:08<00:13,  4.48s/it]
+
+Loading safetensors checkpoint shards:  60% Completed | 3/5 [00:09<00:05,  2.84s/it]
+
+Loading safetensors checkpoint shards:  80% Completed | 4/5 [00:13<00:03,  3.25s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 5/5 [00:20<00:00,  4.74s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 5/5 [00:20<00:00,  4.20s/it]
+
+INFO 11-19 20:46:09 [default_loader.py:268] Loading weights took 19.55 seconds
+INFO 11-19 20:46:14 [gpu_model_runner.py:2392] Model loading took 8.5672 GiB and 27.481701 seconds
+INFO 11-19 20:46:14 [gpu_model_runner.py:3000] Encoder cache will be initialized with a budget of 8192 tokens, and profiled with 1 video items of the maximum feature size.
+INFO 11-19 20:46:26 [backends.py:539] Using cache directory: ~/.cache/vllm/torch_compile_cache/3e3a624b63/rank_0_0/backbone for vLLM's torch.compile
+INFO 11-19 20:46:26 [backends.py:550] Dynamo bytecode transform time: 2.95 s
+INFO 11-19 20:46:27 [backends.py:161] Directly load the compiled graph(s) for dynamic shape from the cache, took 1.610 s
+INFO 11-19 20:46:28 [monitor.py:34] torch.compile takes 2.95 s in total
+INFO 11-19 20:46:56 [gpu_worker.py:298] Available KV cache memory: 0.72 GiB
+INFO 11-19 20:46:56 [kv_cache_utils.py:864] GPU KV cache size: 13,504 tokens
+INFO 11-19 20:46:56 [kv_cache_utils.py:868] Maximum concurrency for 8,192 tokens per request: 1.65x
+
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   0%|          | 0/7 [00:00<?, ?it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  14%|█▍        | 1/7 [00:00<00:02,  2.62it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  29%|██▊       | 2/7 [00:00<00:02,  2.37it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  43%|████▎     | 3/7 [00:01<00:01,  3.02it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  57%|█████▋    | 4/7 [00:01<00:00,  3.45it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  71%|███████▏  | 5/7 [00:01<00:00,  3.76it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  86%|████████▌ | 6/7 [00:01<00:00,  3.97it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 7/7 [00:02<00:00,  3.66it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 7/7 [00:02<00:00,  3.42it/s]
+INFO 11-19 20:46:59 [gpu_model_runner.py:3118] Graph capturing finished in 2 secs, took 0.08 GiB
+INFO 11-19 20:46:59 [gpu_worker.py:391] Free memory on device (14.61/15.92 GiB) on startup. Desired GPU memory utilization is (0.66, 10.51 GiB). Actual usage is 8.57 GiB for weight, 1.21 GiB for peak activation, 0.01 GiB for non-torch memory, and 0.08 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=529101660` to fit into requested memory, or `--kv-cache-memory=4936590336` to fully utilize gpu memory. Current kv cache memory in use is 774468444 bytes.
+INFO 11-19 20:46:59 [core.py:218] init engine (profile, create kv cache, warmup model) took 45.64 seconds
+INFO 11-19 20:47:00 [llm.py:295] Supported_tasks: ('generate',)
+INFO 11-19 20:47:00 [__init__.py:36] No IOProcessor plugins requested by the model
+
+
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+
+
+
+[2026-11-19T20:56:42] lô 63/67 xong 578s (9.0s/item)
+[2026-11-19T21:05:58] lô 64/67 xong 557s (8.7s/item)
+[2026-11-19T21:15:34] lô 65/67 xong 575s (9.0s/item)
+[2026-11-19T21:23:56] lô 66/67 xong 502s (7.8s/item)
+[2026-11-19T21:27:59] lô 67/67 xong 244s (6.8s/item)
+[2026-11-19T21:27:59] XONG -> ~/capstone-sciver/sciverx/processed/validation/descriptions/descriptions_chart.jsonl
+[rank0]:[W1119 21:28:02.484316574 ProcessGroupNCCL.cpp:1538] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+== units 21:28:08
+Token indices sequence length is longer than the specified maximum sequence length for this model (1166 > 512). Running this sequence through the model will result in indexing errors
+[units] kho SD (bảng=description, biểu đồ=description): 21658 đơn vị {'paragraph': 14344, 'table_full': 2628, 'chart_caption': 4686}, max 384 wp, thiếu mô tả 0
+[units] kho G1 (bảng=rows, biểu đồ=description): 24416 đơn vị {'paragraph': 14344, 'table_full': 1785, 'table_rows': 3601, 'chart_caption': 4686}, max 384 wp, thiếu mô tả 0
+== index 21:29:49
+[index] SD: 21658 vectors
+[index] G1: 24416 vectors
+== retrieve 21:33:16
+[retrieve] SD/bm25: 1000 claim
+[retrieve] SD/dense: 1000 claim
+[retrieve] SD/hybrid: 1000 claim
+[retrieve] G1/bm25: 1000 claim
+[retrieve] G1/dense: 1000 claim
+[retrieve] G1/hybrid: 1000 claim
+[retrieve] → ~/capstone-sciver/sciverx/runs/20261119_table4_retrieval_validation_c277365f
+== evaluate 21:34:01
+[evaluate] tập ghép cặp: {'n_claims': 1000, 'PAIRED_RETR': 945}
+[evaluate] G1_bm25: n=1000 hit@1=0.786 hit@3=0.955 recall@3=0.6548 visual@3=0.576 mrr=0.8727
+[evaluate] G1_bm25@PAIRED_RETR: n=945 hit@1=0.782 hit@3=0.9566 recall@3=0.6575 visual@3=0.5873 mrr=0.871
+[evaluate] G1_dense: n=1000 hit@1=0.603 hit@3=0.857 recall@3=0.5013 visual@3=0.371 mrr=0.7429
+[evaluate] G1_dense@PAIRED_RETR: n=945 hit@1=0.6063 hit@3=0.8614 recall@3=0.5044 visual@3=0.3788 mrr=0.7464
+[evaluate] G1_hybrid: n=1000 hit@1=0.757 hit@3=0.938 recall@3=0.618 visual@3=0.5 mrr=0.8529
+[evaluate] G1_hybrid@PAIRED_RETR: n=945 hit@1=0.7577 hit@3=0.9386 recall@3=0.6199 visual@3=0.5111 mrr=0.8539
+[evaluate] SD_bm25: n=1000 hit@1=0.787 hit@3=0.956 recall@3=0.6525 visual@3=0.589 mrr=0.8733
+[evaluate] SD_bm25@PAIRED_RETR: n=945 hit@1=0.782 hit@3=0.9587 recall@3=0.6557 visual@3=0.6 mrr=0.8712
+[evaluate] SD_dense: n=1000 hit@1=0.605 hit@3=0.868 recall@3=0.5101 visual@3=0.377 mrr=0.7463
+[evaluate] SD_dense@PAIRED_RETR: n=945 hit@1=0.6063 hit@3=0.8709 recall@3=0.5124 visual@3=0.382 mrr=0.7482
+[evaluate] SD_hybrid: n=1000 hit@1=0.754 hit@3=0.942 recall@3=0.6158 visual@3=0.509 mrr=0.8517
+[evaluate] SD_hybrid@PAIRED_RETR: n=945 hit@1=0.7577 hit@3=0.9439 recall@3=0.618 visual@3=0.5164 mrr=0.8541
+== blocks ~/capstone-sciver/sciverx/runs/20261119_table4_retrieval_validation_c277365f
+[blocks] G1/bm25: 1000 claim, token trung vị 1493, max 5705, có cắt/bỏ 27
+[blocks] G1/dense: 1000 claim, token trung vị 1457, max 5990, có cắt/bỏ 49
+[blocks] G1/hybrid: 1000 claim, token trung vị 1503, max 5924, có cắt/bỏ 47
+[blocks] SD/bm25: 1000 claim, token trung vị 1525, max 5712, có cắt/bỏ 33
+[blocks] SD/dense: 1000 claim, token trung vị 1449, max 5920, có cắt/bỏ 39
+[blocks] SD/hybrid: 1000 claim, token trung vị 1508, max 5843, có cắt/bỏ 46
+RUN_DIR ~/capstone-sciver/sciverx/runs/20261119_table4_retrieval_validation_c277365f
+HOÀN TẤT 2026-11-19T21:34:58+07:00

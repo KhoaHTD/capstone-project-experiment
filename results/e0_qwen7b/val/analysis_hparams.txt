@@ -1,0 +1,45 @@
+~/miniconda3/envs/sciver-vllm/lib/python3.10/site-packages/PIL/Image.py:3578: DecompressionBombWarning: Image size (136704000 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
+  warnings.warn(
+====================================================================== 
+1) PHÂN BỐ NHÃN & XU HƯỚNG TRẢ LỜI (chấm chặt)
+direct      n= 248 | nhãn yes  51.2% | mô hình nói yes  52.8% no  43.5% | recall(Entailed)  63.8% recall(Refuted)  55.4%
+parallel    n= 245 | nhãn yes  50.2% | mô hình nói yes  56.7% no  38.0% | recall(Entailed)  54.5% recall(Refuted)  35.2%
+sequential  n= 251 | nhãn yes  53.4% | mô hình nói yes  45.8% no  45.0% | recall(Entailed)  49.3% recall(Refuted)  51.3%
+analytical  n= 256 | nhãn yes  47.3% | mô hình nói yes  57.4% no  35.9% | recall(Entailed)  64.5% recall(Refuted)  40.7%
+TỔNG        n=1000 | nhãn yes  50.5% | mô hình nói yes  53.2% no  40.6% | recall(Entailed)  57.8% recall(Refuted)  45.5%
+====================================================================== 
+2) CÁCH CHẤM GỐC ('yes' ở bất kỳ đâu) — các ca chấm gốc khác chấm chặt
+Số mẫu mà 'có chữ yes' ≠ 'kết luận yes': 29/1000
+    24  không có kết luận (bị tính theo chữ 'yes')
+     2  kết luận 'no' nhưng có chữ 'yes' trong lập luận
+     1  chữ chứa 'yes' trong từ khác: bayesian
+     1  chữ chứa 'yes' trong từ khác: bayesian,bayesopt
+     1  chữ chứa 'yes' trong từ khác: reyes
+Chấm gốc tính ĐÚNG mà chấm chặt tính sai: 34 | ngược lại: 3
+Câu trả lời có 'bayes/eyes/yesterday' (substring 'yes' giả): 7
+====================================================================== 
+3) KHÔNG ĐỌC ĐƯỢC KẾT LUẬN (chấm chặt)
+62 mẫu. Độ dài (ký tự) TB toàn bộ 2185, trung vị 2120, max 4401
+Độ dài nhóm không đọc được: TB 2303, max 4105
+    47  có yes/no ở cuối nhưng sai định dạng
+    15  kết thúc không có yes/no
+   ví dụ đuôi: " percentage points.\n\n8. **Conclusion**:\n   - Based on the aligned numbers and performance comparison, the claim seems accurately supported by the given Table 3.\n\nTherefore, the final answer is: 'Yes'."
+   ví dụ đuôi: "ive (implicit in \\(u_x\\)) which may have divergence. However, there's no definitive evidence from \\(F(t)\\) collapsing into a Dirac \\(\\delta_1\\).\n\n### Final Answer:\nTherefore, the final answer is: $NO$"
+   ví dụ đuôi: "ieves results consistent with the depth of the model. Relative performance auxiliary to A ratings supports Wetühlmann's claims on richer self-attention layers.\n\nTherefore, the final answer is: \n'Yes'."
+Câu trả lời > 15k ký tự (dấu hiệu lặp do temperature 1.0): 0
+====================================================================== 
+4) ĐỘ NGẪU NHIÊN (temperature 1.0, seed không dùng): 2 lần chạy cùng 50 mẫu val lô 0
+49 cặp: kết luận giống nhau 27/49 (55%). Acc lần 1 69.4% vs lần 2 69.4% (chấm chặt)
+====================================================================== 
+5) ĐỘ DÀI NGỮ CẢNH & KÍCH THƯỚC ẢNH vs ACCURACY (chấm chặt)
+Độ dài ngữ cảnh văn bản:
+  Q1:       100–     6755 ký tự | acc  49.2% (n=250)
+  Q2:      6755–     9618 ký tự | acc  48.8% (n=250)
+  Q3:      9618–    12285 ký tự | acc  59.6% (n=250)
+  Q4:     12312–    30762 ký tự | acc  49.2% (n=250)
+Token ảnh ước tính (tổng các ảnh, vLLM không giới hạn max_pixels):
+  Q1:       128–      788 tok | acc  54.4% (n=250)
+  Q2:       792–     1612 tok | acc  55.2% (n=250)
+  Q3:      1613–     3398 tok | acc  50.4% (n=250)
+  Q4:      3405–   174731 tok | acc  46.8% (n=250)
+Mẫu có tổng token ảnh > 1280 (mức max_pixels mà code SciVer định đặt): 589; > 2560: 349

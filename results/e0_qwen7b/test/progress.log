@@ -1,0 +1,47 @@
+[2026-11-13T04:06:51] == testset.json: 2000 mẫu, 40 lô x 50; đã xong 0 lô
+[2026-11-13T04:06:51] [patch] Nạp mô hình, kwargs: {'tensor_parallel_size': 1, 'limit_mm_per_prompt': {'image': 2}, 'max_model_len': 45056, 'gpu_memory_utilization': 0.86, 'max_num_seqs': 16, 'cpu_offload_gb': 7.0}
+[2026-11-13T04:08:57] [patch] Nạp xong sau 125.4s
+[2026-11-13T04:47:27] Lô 1/40 xong (ok) trong 2435s = 48.7s/mẫu | tổng 1/40 lô
+[2026-11-13T05:35:50] Lô 2/40 xong (ok) trong 2904s = 58.1s/mẫu | tổng 2/40 lô
+[2026-11-13T06:19:36] Lô 3/40 xong (ok) trong 2625s = 52.5s/mẫu | tổng 3/40 lô
+[2026-11-13T06:47:31] Lô 4/40 xong (ok) trong 1675s = 33.5s/mẫu | tổng 4/40 lô
+[2026-11-13T07:19:26] Lô 5/40 xong (ok) trong 1916s = 38.3s/mẫu | tổng 5/40 lô
+[2026-11-13T07:53:31] Lô 6/40 xong (ok) trong 2044s = 40.9s/mẫu | tổng 6/40 lô
+[2026-11-13T08:27:18] Lô 7/40 xong (ok) trong 2027s = 40.5s/mẫu | tổng 7/40 lô
+[2026-11-13T08:59:31] Lô 8/40 xong (ok) trong 1934s = 38.7s/mẫu | tổng 8/40 lô
+[2026-11-13T09:37:19] Lô 9/40 xong (ok) trong 2267s = 45.3s/mẫu | tổng 9/40 lô
+[2026-11-13T10:06:33] Lô 10/40 xong (ok) trong 1754s = 35.1s/mẫu | tổng 10/40 lô
+[2026-11-13T10:40:11] Lô 11/40 xong (ok) trong 2019s = 40.4s/mẫu | tổng 11/40 lô
+[2026-11-13T11:09:08] Lô 12/40 xong (ok) trong 1736s = 34.7s/mẫu | tổng 12/40 lô
+[2026-11-13T11:41:52] Lô 13/40 xong (ok) trong 1964s = 39.3s/mẫu | tổng 13/40 lô
+[2026-11-13T12:09:26] Lô 14/40 xong (ok) trong 1654s = 33.1s/mẫu | tổng 14/40 lô
+[2026-11-13T12:35:51] Lô 15/40 xong (ok) trong 1585s = 31.7s/mẫu | tổng 15/40 lô
+[2026-11-13T13:12:57] Lô 16/40 xong (ok) trong 2226s = 44.5s/mẫu | tổng 16/40 lô
+[2026-11-13T13:41:58] Lô 17/40 xong (ok) trong 1741s = 34.8s/mẫu | tổng 17/40 lô
+[2026-11-13T14:11:58] Lô 18/40 xong (ok) trong 1800s = 36.0s/mẫu | tổng 18/40 lô
+[2026-11-13T14:37:23] Lô 19/40 xong (ok) trong 1524s = 30.5s/mẫu | tổng 19/40 lô
+[2026-11-13T15:03:33] Lô 20/40 xong (ok) trong 1570s = 31.4s/mẫu | tổng 20/40 lô
+[2026-11-13T15:52:37] Lô 21/40 xong (ok) trong 2944s = 58.9s/mẫu | tổng 21/40 lô
+[2026-11-13T16:39:17] Lô 22/40 xong (ok) trong 2800s = 56.0s/mẫu | tổng 22/40 lô
+[2026-11-13T17:19:23] Lô 23/40 xong (ok) trong 2406s = 48.1s/mẫu | tổng 23/40 lô
+[2026-11-13T18:00:12] Lô 24/40 xong (ok) trong 2449s = 49.0s/mẫu | tổng 24/40 lô
+[2026-11-13T18:47:21] Lô 25/40 xong (ok) trong 2829s = 56.6s/mẫu | tổng 25/40 lô
+[2026-11-13T19:37:24] Lô 26/40 xong (ok) trong 3003s = 60.1s/mẫu | tổng 26/40 lô
+[2026-11-13T20:46:11] Lô 27/40 xong (ok) trong 4127s = 82.5s/mẫu | tổng 27/40 lô
+[2026-11-13T21:47:47] Lô 28/40 xong (ok) trong 3696s = 73.9s/mẫu | tổng 28/40 lô
+[2026-11-13T22:38:35] Lô 29/40 xong (ok) trong 3048s = 61.0s/mẫu | tổng 29/40 lô
+[2026-11-13T23:20:10] Lô 30/40 xong (ok) trong 2495s = 49.9s/mẫu | tổng 30/40 lô
+[2026-11-14T00:15:15] Lô 31/40 xong (ok) trong 3305s = 66.1s/mẫu | tổng 31/40 lô
+[2026-11-14T01:02:50] Lô 32/40 xong (ok) trong 2854s = 57.1s/mẫu | tổng 32/40 lô
+[2026-11-14T01:41:09] == testset.json: 2000 mẫu, 40 lô x 50; đã xong 32 lô
+[2026-11-14T01:41:09] [patch] Nạp mô hình, kwargs: {'tensor_parallel_size': 1, 'limit_mm_per_prompt': {'image': 2}, 'max_model_len': 45056, 'gpu_memory_utilization': 0.86, 'max_num_seqs': 16, 'cpu_offload_gb': 7.0}
+[2026-11-14T01:43:05] [patch] Nạp xong sau 115.7s
+[2026-11-14T02:23:49] Lô 33/40 xong (ok) trong 2560s = 51.2s/mẫu | tổng 33/40 lô
+[2026-11-14T03:00:52] Lô 34/40 xong (ok) trong 2223s = 44.5s/mẫu | tổng 34/40 lô
+[2026-11-14T03:41:50] Lô 35/40 xong (ok) trong 2458s = 49.2s/mẫu | tổng 35/40 lô
+[2026-11-14T04:29:10] Lô 36/40 xong (ok) trong 2839s = 56.8s/mẫu | tổng 36/40 lô
+[2026-11-14T05:19:09] Lô 37/40 xong (ok) trong 2999s = 60.0s/mẫu | tổng 37/40 lô
+[2026-11-14T06:00:03] Lô 38/40 xong (ok) trong 2455s = 49.1s/mẫu | tổng 38/40 lô
+[2026-11-14T06:38:55] Lô 39/40 xong (ok) trong 2332s = 46.6s/mẫu | tổng 39/40 lô
+[2026-11-14T07:18:30] Lô 40/40 xong (ok) trong 2374s = 47.5s/mẫu | tổng 40/40 lô
+[2026-11-14T07:18:30] == XONG testset.json: 2000 mẫu, lỗi chạy 0 -> ~/capstone-sciver/outputs/e0_qwen7b/test/Qwen2.5-VL-7B-Instruct.json

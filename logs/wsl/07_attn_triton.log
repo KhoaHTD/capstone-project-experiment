@@ -1,0 +1,20 @@
+== VLLM_ATTENTION_BACKEND=TRITON_ATTN_VLLM_V1 VLLM_USE_V1=1
+ERROR 11-12 03:32:09 [core.py:502]   File "~/miniconda3/envs/sciver-gpu/lib/python3.10/site-packages/triton/backends/nvidia/compiler.py", line 449, in <lambda>
+
+ERROR 11-12 03:32:09 [core.py:502]     stages["ttgir"] = lambda src, metadata: self.make_ttgir(src, metadata, options, capability)
+
+ERROR 11-12 03:32:09 [core.py:502]   File "~/miniconda3/envs/sciver-gpu/lib/python3.10/site-packages/triton/backends/nvidia/compiler.py", line 312, in make_ttgir
+
+ERROR 11-12 03:32:09 [core.py:502]     pm.run(mod)
+
+ERROR 11-12 03:32:09 [core.py:502] RuntimeError: PassManager::run failed
+    unified_attention_with_output = torch.ops.vllm.unified_attention_with_output(query_2, key_2, value, output_1, 'model.layers.0.self_attn.attn');  query_2 = key_2 = value = output_1 = unified_attention_with_output = None
+  File "~/miniconda3/envs/sciver-gpu/lib/python3.10/site-packages/vllm/attention/layer.py", line 425, in unified_attention_with_output
+  File "~/miniconda3/envs/sciver-gpu/lib/python3.10/site-packages/vllm/v1/attention/backends/triton_attn.py", line 238, in forward
+  File "~/miniconda3/envs/sciver-gpu/lib/python3.10/site-packages/vllm/attention/ops/chunked_prefill_paged_decode.py", line 236, in chunked_prefill_paged_decode
+    context_attention_fwd(
+  File "~/miniconda3/envs/sciver-gpu/lib/python3.10/site-packages/vllm/attention/ops/prefix_prefill.py", line 849, in context_attention_fwd
+  File "~/miniconda3/envs/sciver-gpu/lib/python3.10/site-packages/triton/backends/nvidia/compiler.py", line 449, in <lambda>
+  File "~/miniconda3/envs/sciver-gpu/lib/python3.10/site-packages/triton/backends/nvidia/compiler.py", line 312, in make_ttgir
+RuntimeError: PassManager::run failed
+vllm.v1.engine.exceptions.EngineDeadError: EngineCore encountered an issue. See stack trace (above) for the root cause.

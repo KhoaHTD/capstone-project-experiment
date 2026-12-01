@@ -1,0 +1,8 @@
+== Điểm val
+loại            n     gốc    chặt
+direct        248    62.5    59.7
+parallel      245    47.8    44.9
+sequential    251    53.4    50.2
+analytical    256    55.5    52.0
+total        1000    54.8    51.7
+Không đọc được kết luận (cách chặt): 62/1000

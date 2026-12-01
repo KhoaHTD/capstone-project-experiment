@@ -1,0 +1,14 @@
+== units 04:01:54
+Token indices sequence length is longer than the specified maximum sequence length for this model (1166 > 512). Running this sequence through the model will result in indexing errors
+[units] kho G1cap (bảng=rows, biểu đồ=caption): 24071 đơn vị {'paragraph': 14344, 'table_full': 1785, 'table_rows': 3601, 'chart_caption': 4341}, max 384 wp, thiếu mô tả 0
+== index 04:02:51
+LỖI ở index
+== chạy lại (chỉ bm25) 04:34:32
+== retrieve 04:34:32
+[retrieve] G1cap/bm25: 1000 claim
+[retrieve] → ~/capstone-sciver/sciverx/runs/20261118_table4_dev_caption_validation_1817b6b4
+== evaluate 04:34:49
+[evaluate] tập ghép cặp: {'n_claims': 1000, 'PAIRED_RETR': 945}
+[evaluate] G1cap_bm25: n=1000 hit@1=0.754 hit@3=0.938 recall@3=0.6155 visual@3=0.415 mrr=0.8482
+[evaluate] G1cap_bm25@PAIRED_RETR: n=945 hit@1=0.7492 hit@3=0.9365 recall@3=0.6162 visual@3=0.419 mrr=0.8452
+XONG 04:34:53

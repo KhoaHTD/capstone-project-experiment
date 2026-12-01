@@ -1,0 +1,20 @@
+BẮT ĐẦU 2026-11-14T01:41:03+07:00
+== Điểm val
+loại            n     gốc    chặt
+direct        248    62.5    59.7
+parallel      245    47.8    44.9
+sequential    251    53.4    50.2
+analytical    256    55.5    52.0
+total        1000    54.8    51.7
+Không đọc được kết luận (cách chặt): 62/1000
+test: lần chạy 1 bắt đầu 2026-11-14T01:41:03+07:00
+test: lần chạy 1 kết thúc mã 0 2026-11-14T07:18:50+07:00
+== Điểm test
+loại            n     gốc    chặt
+direct        502    59.6    57.8
+parallel      505    55.0    50.9
+sequential    499    53.3    49.7
+analytical    494    61.7    58.3
+total        2000    57.4    54.1
+Không đọc được kết luận (cách chặt): 106/2000
+HOÀN TẤT 2026-11-14T07:18:51+07:00

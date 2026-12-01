@@ -1,0 +1,7 @@
+﻿loại            n       gốc   chặt v1   chặt v2
+direct        502      59.6      57.8      59.6
+parallel      505      55.0      50.9      53.1
+sequential    499      53.3      49.7      52.3
+analytical    494      61.7      58.3      61.3
+total        2000      57.4      54.1      56.5
+Không đọc được kết luận: chặt v1 106/2000, chặt v2 36/2000

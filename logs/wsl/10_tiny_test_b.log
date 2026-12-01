@@ -1,0 +1,7 @@
+torch                                    2.8.0
+transformers                             4.56.1
+vllm                                     0.10.2
+[1;36m(EngineCore_DP0 pid=692)[0;0m INFO 11-12 03:38:29 [cuda.py:362] Using Flash Attention backend on V1 engine.
+nạp xong sau 26.6s
+SINH: ' Paris. It is the largest city in Europe and the third largest in the world'
+ERROR 11-12 03:39:37 [core_client.py:564] Engine core proc EngineCore_DP0 died unexpectedly, shutting down client.

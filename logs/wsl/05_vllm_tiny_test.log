@@ -1,0 +1,40 @@
+    return self._wrapped_call(self, *args, **kwargs)
+  File "~/miniconda3/envs/sciver-gpu/lib/python3.10/site-packages/torch/fx/graph_module.py", line 406, in __call__
+    raise e
+  File "~/miniconda3/envs/sciver-gpu/lib/python3.10/site-packages/torch/fx/graph_module.py", line 393, in __call__
+    return super(self.cls, obj).__call__(*args, **kwargs)  # type: ignore[misc]
+  File "~/miniconda3/envs/sciver-gpu/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "~/miniconda3/envs/sciver-gpu/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "<eval_with_key>.2", line 5, in forward
+    unified_attention_with_output = torch.ops.vllm.unified_attention_with_output(query_2, key_2, value, output_1, 'model.layers.0.self_attn.attn');  query_2 = key_2 = value = output_1 = unified_attention_with_output = None
+  File "~/miniconda3/envs/sciver-gpu/lib/python3.10/site-packages/torch/_ops.py", line 1158, in __call__
+    return self._op(*args, **(kwargs or {}))
+  File "~/miniconda3/envs/sciver-gpu/lib/python3.10/site-packages/vllm/attention/layer.py", line 425, in unified_attention_with_output
+    self.impl.forward(self,
+  File "~/miniconda3/envs/sciver-gpu/lib/python3.10/site-packages/vllm/v1/attention/backends/flash_attn.py", line 622, in forward
+    flash_attn_varlen_func(
+  File "~/miniconda3/envs/sciver-gpu/lib/python3.10/site-packages/vllm/vllm_flash_attn/flash_attn_interface.py", line 227, in flash_attn_varlen_func
+    out, softmax_lse = torch.ops._vllm_fa2_C.varlen_fwd(
+  File "~/miniconda3/envs/sciver-gpu/lib/python3.10/site-packages/torch/_ops.py", line 1158, in __call__
+    return self._op(*args, **(kwargs or {}))
+RuntimeError: CUDA error: no kernel image is available for execution on the device
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+Traceback (most recent call last):
+  File "<stdin>", line 6, in <module>
+  File "~/miniconda3/envs/sciver-gpu/lib/python3.10/site-packages/vllm/utils.py", line 1218, in inner
+    return fn(*args, **kwargs)
+  File "~/miniconda3/envs/sciver-gpu/lib/python3.10/site-packages/vllm/entrypoints/llm.py", line 481, in generate
+    outputs = self._run_engine(use_tqdm=use_tqdm)
+  File "~/miniconda3/envs/sciver-gpu/lib/python3.10/site-packages/vllm/entrypoints/llm.py", line 1476, in _run_engine
+    step_outputs = self.llm_engine.step()
+  File "~/miniconda3/envs/sciver-gpu/lib/python3.10/site-packages/vllm/v1/engine/llm_engine.py", line 231, in step
+    outputs = self.engine_core.get_output()
+  File "~/miniconda3/envs/sciver-gpu/lib/python3.10/site-packages/vllm/v1/engine/core_client.py", line 647, in get_output
+    raise self._format_exception(outputs) from None
+vllm.v1.engine.exceptions.EngineDeadError: EngineCore encountered an issue. See stack trace (above) for the root cause.
+

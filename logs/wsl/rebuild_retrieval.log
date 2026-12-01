@@ -1,0 +1,62 @@
+== BẮT ĐẦU 2026-11-28T20:27:43+07:00 | commit aac542c + thay đổi chưa commit: 38 file
+== pytest 20:27:44
+........................................................................ [ 26%]
+........................................................................ [ 52%]
+........................................................................ [ 79%]
+.........................................................                [100%]
+== units 20:27:52
+Token indices sequence length is longer than the specified maximum sequence length for this model (1166 > 512). Running this sequence through the model will result in indexing errors
+[units] kho SD (bảng=description, biểu đồ=description): 21658 đơn vị {'paragraph': 14344, 'table_full': 2628, 'chart_caption': 4686}, max 384 wp, thiếu mô tả 0
+[units] kho G1 (bảng=rows, biểu đồ=description): 24416 đơn vị {'paragraph': 14344, 'table_full': 1785, 'table_rows': 3601, 'chart_caption': 4686}, max 384 wp, thiếu mô tả 0
+== index 20:29:31
+[index] SD: 21658 vectors
+[index] G1: 24416 vectors
+== retrieve 20:32:47
+[retrieve] SD/bm25 (bm25): 1000 claim
+[retrieve] SD/dense (dense): 1000 claim
+[retrieve] SD/hybrid (hybrid): 1000 claim
+[retrieve] G1/bm25 (bm25): 1000 claim
+[retrieve] G1/dense (dense): 1000 claim
+[retrieve] G1/hybrid (hybrid): 1000 claim
+[retrieve] → ~/capstone-sciver/sciverx/runs/20261128_table4_retrieval_validation_145bb6c6
+== evaluate 20:33:47
+[evaluate] tập ghép cặp: {'n_claims': 1000, 'PAIRED_RETR': 945}
+[evaluate] G1_bm25: n=1000 hit@5=0.986 recall@5=0.7956 visual@5=0.75 mrr=0.8763
+[evaluate] G1_bm25@PAIRED_RETR: n=945 hit@5=0.9862 recall@5=0.7992 visual@5=0.7619 mrr=0.8746
+[evaluate] delivered/G1_bm25: n=1000 đủ bảng khi đến model=0.746 (direct=0.9113 analytical=0.7539 parallel=0.6898 sequential=0.6295) token TB=2369.54 bị cắt=0.001
+[evaluate] G1_dense: n=1000 hit@5=0.924 recall@5=0.6374 visual@5=0.51 mrr=0.7407
+[evaluate] G1_dense@PAIRED_RETR: n=945 hit@5=0.9259 recall@5=0.6398 visual@5=0.5175 mrr=0.7443
+[evaluate] delivered/G1_dense: n=1000 đủ bảng khi đến model=0.508 (direct=0.7863 analytical=0.4766 parallel=0.4286 sequential=0.3426) token TB=2477.524 bị cắt=0.004
+[evaluate] G1_hybrid: n=1000 hit@5=0.983 recall@5=0.7555 visual@5=0.665 mrr=0.8527
+[evaluate] G1_hybrid@PAIRED_RETR: n=945 hit@5=0.9831 recall@5=0.7589 visual@5=0.6762 mrr=0.8537
+[evaluate] delivered/G1_hybrid: n=1000 đủ bảng khi đến model=0.665 (direct=0.8992 analytical=0.6289 parallel=0.5878 sequential=0.5458) token TB=2455.654 bị cắt=0.004
+[evaluate] SD_bm25: n=1000 hit@5=0.982 recall@5=0.796 visual@5=0.764 mrr=0.8762
+[evaluate] SD_bm25@PAIRED_RETR: n=945 hit@5=0.9831 recall@5=0.7984 visual@5=0.7735 mrr=0.8742
+[evaluate] delivered/SD_bm25: n=1000 đủ bảng khi đến model=0.762 (direct=0.9113 analytical=0.7852 parallel=0.6735 sequential=0.6773) token TB=2391.319 bị cắt=0.001
+[evaluate] SD_dense: n=1000 hit@5=0.93 recall@5=0.6396 visual@5=0.527 mrr=0.7447
+[evaluate] SD_dense@PAIRED_RETR: n=945 hit@5=0.9312 recall@5=0.6407 visual@5=0.5333 mrr=0.7465
+[evaluate] delivered/SD_dense: n=1000 đủ bảng khi đến model=0.525 (direct=0.7823 analytical=0.5195 parallel=0.4408 sequential=0.3586) token TB=2422.614 bị cắt=0.003
+[evaluate] SD_hybrid: n=1000 hit@5=0.98 recall@5=0.7616 visual@5=0.695 mrr=0.8495
+[evaluate] SD_hybrid@PAIRED_RETR: n=945 hit@5=0.9799 recall@5=0.7645 visual@5=0.7048 mrr=0.8512
+[evaluate] delivered/SD_hybrid: n=1000 đủ bảng khi đến model=0.689 (direct=0.8669 analytical=0.6914 parallel=0.6163 sequential=0.5817) token TB=2410.778 bị cắt=0.002
+[evaluate] compare/G1_bm25__vs__G1_dense: n=1000 recall@5 Δ=-0.1582 visual@5 Δ=-0.24 [-0.2753, -0.2049] p=0.0
+[evaluate] compare-delivered/G1_bm25__vs__G1_dense: n=1000 đủ bảng khi đến model Δ=-0.238 [-0.2725, -0.202] p=0.0
+[evaluate] compare/G1_bm25__vs__G1_hybrid: n=1000 recall@5 Δ=-0.0401 visual@5 Δ=-0.085 [-0.1118, -0.0582] p=0.0
+[evaluate] compare-delivered/G1_bm25__vs__G1_hybrid: n=1000 đủ bảng khi đến model Δ=-0.081 [-0.1074, -0.0538] p=0.0
+[evaluate] compare/G1_dense__vs__G1_hybrid: n=1000 recall@5 Δ=0.1181 visual@5 Δ=0.155 [0.1274, 0.1841] p=0.0
+[evaluate] compare-delivered/G1_dense__vs__G1_hybrid: n=1000 đủ bảng khi đến model Δ=0.157 [0.1301, 0.1864] p=0.0
+[evaluate] compare/SD_bm25__vs__SD_dense: n=1000 recall@5 Δ=-0.1564 visual@5 Δ=-0.237 [-0.2736, -0.202] p=0.0
+[evaluate] compare-delivered/SD_bm25__vs__SD_dense: n=1000 đủ bảng khi đến model Δ=-0.237 [-0.2736, -0.2024] p=0.0
+[evaluate] compare/SD_bm25__vs__SD_hybrid: n=1000 recall@5 Δ=-0.0344 visual@5 Δ=-0.069 [-0.0972, -0.0401] p=0.0
+[evaluate] compare-delivered/SD_bm25__vs__SD_hybrid: n=1000 đủ bảng khi đến model Δ=-0.073 [-0.1008, -0.0441] p=0.0
+[evaluate] compare/SD_dense__vs__SD_hybrid: n=1000 recall@5 Δ=0.122 visual@5 Δ=0.168 [0.1423, 0.1938] p=0.0
+[evaluate] compare-delivered/SD_dense__vs__SD_hybrid: n=1000 đủ bảng khi đến model Δ=0.164 [0.1383, 0.1891] p=0.0
+== blocks ~/capstone-sciver/sciverx/runs/20261128_table4_retrieval_validation_145bb6c6
+[blocks] G1/bm25: 1000 claim, token trung vị 1445, max 5695, có cắt/bỏ 28
+[blocks] G1/dense: 1000 claim, token trung vị 1398, max 5990, có cắt/bỏ 50
+[blocks] G1/hybrid: 1000 claim, token trung vị 1447, max 5924, có cắt/bỏ 48
+[blocks] SD/bm25: 1000 claim, token trung vị 1476, max 5695, có cắt/bỏ 33
+[blocks] SD/dense: 1000 claim, token trung vị 1384, max 5920, có cắt/bỏ 40
+[blocks] SD/hybrid: 1000 claim, token trung vị 1449, max 5843, có cắt/bỏ 44
+RUN_DIR ~/capstone-sciver/sciverx/runs/20261128_table4_retrieval_validation_145bb6c6
+HOÀN TẤT 2026-11-28T20:34:48+07:00

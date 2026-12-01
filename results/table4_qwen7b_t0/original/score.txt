@@ -1,0 +1,8 @@
+== Điểm original
+loại            n       gốc   chặt v1   chặt v2
+direct        248      66.5      66.5      66.5
+parallel      245      53.1      53.1      53.1
+sequential    251      62.5      62.2      62.2
+analytical    256      63.3      63.3      63.3
+total        1000      61.4      61.3      61.3
+Không đọc được kết luận: chặt v1 3/1000, chặt v2 2/1000

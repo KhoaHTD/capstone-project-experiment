@@ -1,0 +1,450 @@
+INFO 11-30 17:41:16 [__init__.py:216] Automatically detected platform cuda.
+[2026-11-30T17:41:17] == valset.json: 1000 mẫu, 20 lô x 50; đã xong 12 lô
+[2026-11-30T17:41:17] Lô 12 đã làm sập engine 5 lần -> chạy theo nhóm 1 mẫu
+[2026-11-30T17:41:17]   dùng lại 28 mẫu đã xong từ done_items/
+[2026-11-30T17:41:17] [patch] Nạp mô hình, kwargs: {'tensor_parallel_size': 1, 'limit_mm_per_prompt': {'image': 2}, 'max_model_len': 45056, 'gpu_memory_utilization': 0.86, 'max_num_seqs': 16, 'cpu_offload_gb': 7.0}
+INFO 11-30 17:41:17 [utils.py:328] non-default args: {'max_model_len': 45056, 'cpu_offload_gb': 7.0, 'gpu_memory_utilization': 0.86, 'max_num_seqs': 16, 'disable_log_stats': True, 'limit_mm_per_prompt': {'image': 2}, 'model': 'Qwen/Qwen2.5-VL-7B-Instruct'}
+WARNING 11-30 17:41:17 [__init__.py:554] The global random seed is set to 0. Since VLLM_ENABLE_V1_MULTIPROCESSING is set to False, this may affect the random state of the Python process that launched vLLM.
+INFO 11-30 17:41:23 [__init__.py:742] Resolved architecture: Qwen2_5_VLForConditionalGeneration
+`torch_dtype` is deprecated! Use `dtype` instead!
+INFO 11-30 17:41:23 [__init__.py:1815] Using max model len 45056
+INFO 11-30 17:41:24 [scheduler.py:222] Chunked prefill is enabled with max_num_batched_tokens=8192.
+INFO 11-30 17:41:26 [core.py:76] Initializing a V1 LLM engine (v0.10.2) with config: model='Qwen/Qwen2.5-VL-7B-Instruct', speculative_config=None, tokenizer='Qwen/Qwen2.5-VL-7B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=45056, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, decoding_config=DecodingConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_backend=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=Qwen/Qwen2.5-VL-7B-Instruct, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=True, pooler_config=None, compilation_config={"level":3,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":["vllm.unified_attention","vllm.unified_attention_with_output","vllm.mamba_mixer2","vllm.mamba_mixer","vllm.short_conv","vllm.linear_attention","vllm.plamo2_mamba_mixer","vllm.gdn_attention"],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"cudagraph_mode":1,"use_cudagraph":true,"cudagraph_num_of_warmups":1,"cudagraph_capture_sizes":[32,24,16,8,4,2,1],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"pass_config":{},"max_capture_size":32,"local_cache_dir":null}
+[W1130 17:41:27.526008144 ProcessGroupNCCL.cpp:981] Warning: TORCH_NCCL_AVOID_RECORD_STREAMS is the default now, this environment variable is thus deprecated. (function operator())
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+INFO 11-30 17:41:27 [parallel_state.py:1165] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+WARNING 11-30 17:41:27 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+
+
+WARNING 11-30 17:41:31 [profiling.py:280] The sequence length (45056) is smaller than the pre-defined worst-case total number of multimodal tokens (49152). This may cause certain multi-modal inputs to fail during inference. To avoid this, you should increase `max_model_len` or reduce `mm_counts`.
+INFO 11-30 17:41:31 [gpu_model_runner.py:2338] Starting to load model Qwen/Qwen2.5-VL-7B-Instruct...
+INFO 11-30 17:41:31 [gpu_model_runner.py:2370] Loading model from scratch...
+INFO 11-30 17:41:31 [cuda.py:362] Using Flash Attention backend on V1 engine.
+INFO 11-30 17:41:38 [weight_utils.py:348] Using model weights format ['*.safetensors']
+
+Loading safetensors checkpoint shards:   0% Completed | 0/5 [00:00<?, ?it/s]
+
+Loading safetensors checkpoint shards:  20% Completed | 1/5 [00:05<00:22,  5.51s/it]
+
+Loading safetensors checkpoint shards:  40% Completed | 2/5 [00:10<00:16,  5.35s/it]
+
+Loading safetensors checkpoint shards:  60% Completed | 3/5 [00:11<00:06,  3.40s/it]
+
+Loading safetensors checkpoint shards:  80% Completed | 4/5 [00:16<00:03,  3.78s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 5/5 [00:21<00:00,  4.33s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 5/5 [00:21<00:00,  4.30s/it]
+
+INFO 11-30 17:42:00 [default_loader.py:268] Loading weights took 20.56 seconds
+INFO 11-30 17:42:01 [gpu_model_runner.py:2392] Model loading took 8.5672 GiB and 28.608321 seconds
+INFO 11-30 17:42:01 [gpu_model_runner.py:3000] Encoder cache will be initialized with a budget of 32768 tokens, and profiled with 1 video items of the maximum feature size.
+INFO 11-30 17:42:16 [backends.py:539] Using cache directory: ~/.cache/vllm/torch_compile_cache/5ec3d3db4f/rank_0_0/backbone for vLLM's torch.compile
+INFO 11-30 17:42:16 [backends.py:550] Dynamo bytecode transform time: 2.69 s
+INFO 11-30 17:42:17 [backends.py:161] Directly load the compiled graph(s) for dynamic shape from the cache, took 1.447 s
+INFO 11-30 17:42:18 [monitor.py:34] torch.compile takes 2.69 s in total
+INFO 11-30 17:42:58 [gpu_worker.py:298] Available KV cache memory: 2.51 GiB
+INFO 11-30 17:42:59 [kv_cache_utils.py:864] GPU KV cache size: 47,040 tokens
+INFO 11-30 17:42:59 [kv_cache_utils.py:868] Maximum concurrency for 45,056 tokens per request: 1.04x
+
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   0%|          | 0/7 [00:00<?, ?it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  14%|█▍        | 1/7 [00:00<00:02,  2.05it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  29%|██▊       | 2/7 [00:01<00:02,  1.87it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  43%|████▎     | 3/7 [00:01<00:01,  2.38it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  57%|█████▋    | 4/7 [00:01<00:01,  2.71it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  71%|███████▏  | 5/7 [00:01<00:00,  2.95it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  86%|████████▌ | 6/7 [00:02<00:00,  3.11it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 7/7 [00:02<00:00,  2.52it/s]
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 7/7 [00:02<00:00,  2.54it/s]
+INFO 11-30 17:43:02 [gpu_model_runner.py:3118] Graph capturing finished in 3 secs, took 0.08 GiB
+INFO 11-30 17:43:02 [gpu_worker.py:391] Free memory on device (14.61/15.92 GiB) on startup. Desired GPU memory utilization is (0.86, 13.69 GiB). Actual usage is 8.57 GiB for weight, 2.6 GiB for peak activation, 0.01 GiB for non-torch memory, and 0.08 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=2452789903` to fit into requested memory, or `--kv-cache-memory=3441383424` to fully utilize gpu memory. Current kv cache memory in use is 2698156687 bytes.
+INFO 11-30 17:43:02 [core.py:218] init engine (profile, create kv cache, warmup model) took 61.19 seconds
+INFO 11-30 17:43:03 [llm.py:295] Supported_tasks: ('generate',)
+INFO 11-30 17:43:03 [__init__.py:36] No IOProcessor plugins requested by the model
+[2026-11-30T17:43:03] [patch] Nạp xong sau 106.0s
+
+
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+
+
+Prepare model inputs:   0%|          | 0/1 [00:00<?, ?it/s]
+Prepare model inputs: 100%|██████████| 1/1 [00:00<00:00, 19.14it/s]
+
+
+
+
+
+
+
+
+
+
+Prepare model inputs:   0%|          | 0/1 [00:00<?, ?it/s]
+Prepare model inputs: 100%|██████████| 1/1 [00:00<00:00,  7.05it/s]
+Prepare model inputs: 100%|██████████| 1/1 [00:00<00:00,  7.04it/s]
+
+
+
+
+
+
+Prepare model inputs:   0%|          | 0/1 [00:00<?, ?it/s]
+Prepare model inputs: 100%|██████████| 1/1 [00:00<00:00, 55.30it/s]
+
+
+
+
+
+
+Prepare model inputs:   0%|          | 0/1 [00:00<?, ?it/s]
+Prepare model inputs: 100%|██████████| 1/1 [00:00<00:00, 87.48it/s]
+
+
+
+
+
+
+Prepare model inputs:   0%|          | 0/1 [00:00<?, ?it/s]
+Prepare model inputs: 100%|██████████| 1/1 [00:00<00:00, 72.28it/s]
+
+
+
+
+
+
+Prepare model inputs:   0%|          | 0/1 [00:00<?, ?it/s]
+Prepare model inputs: 100%|██████████| 1/1 [00:00<00:00, 25.43it/s]
+
+
+
+
+
+
+Prepare model inputs:   0%|          | 0/1 [00:00<?, ?it/s]
+Prepare model inputs: 100%|██████████| 1/1 [00:00<00:00, 31.26it/s]
+
+
+
+
+
+
+Prepare model inputs:   0%|          | 0/1 [00:00<?, ?it/s]
+Prepare model inputs: 100%|██████████| 1/1 [00:00<00:00, 22.25it/s]
+
+
+
+
+
+
+Prepare model inputs:   0%|          | 0/1 [00:00<?, ?it/s]
+Prepare model inputs: 100%|██████████| 1/1 [00:00<00:00, 18.15it/s]
+
+
+
+
+
+
+Prepare model inputs:   0%|          | 0/1 [00:00<?, ?it/s]
+Prepare model inputs: 100%|██████████| 1/1 [00:00<00:00,  1.88it/s]
+Prepare model inputs: 100%|██████████| 1/1 [00:00<00:00,  1.88it/s]
+
+
+
+
+
+
+Prepare model inputs:   0%|          | 0/1 [00:00<?, ?it/s]
+Prepare model inputs: 100%|██████████| 1/1 [00:00<00:00, 27.01it/s]
+
+
+
+
+
+
+Prepare model inputs:   0%|          | 0/1 [00:00<?, ?it/s]
+Prepare model inputs: 100%|██████████| 1/1 [00:00<00:00, 35.28it/s]
+
+
+
+
+
+
+Prepare model inputs:   0%|          | 0/1 [00:00<?, ?it/s]
+Prepare model inputs: 100%|██████████| 1/1 [00:00<00:00, 28.21it/s]
+
+
+
+
+
+
+Prepare model inputs:   0%|          | 0/1 [00:00<?, ?it/s]
+Prepare model inputs: 100%|██████████| 1/1 [00:00<00:00, 27.08it/s]
+
+
+
+
+
+
+Prepare model inputs:   0%|          | 0/1 [00:00<?, ?it/s]
+Prepare model inputs: 100%|██████████| 1/1 [00:00<00:00, 108.54it/s]
+
+
+
+
+
+
+Prepare model inputs:   0%|          | 0/1 [00:00<?, ?it/s]
+Prepare model inputs: 100%|██████████| 1/1 [00:00<00:00, 21.55it/s]
+
+
+
+
+
+
+Prepare model inputs:   0%|          | 0/1 [00:00<?, ?it/s]
+Prepare model inputs: 100%|██████████| 1/1 [00:00<00:00, 14.25it/s]
+
+
+
+
+
+
+Prepare model inputs:   0%|          | 0/1 [00:00<?, ?it/s]
+Prepare model inputs: 100%|██████████| 1/1 [00:00<00:00,  5.07it/s]
+Prepare model inputs: 100%|██████████| 1/1 [00:00<00:00,  5.06it/s]
+
+
+
+
+
+
+Prepare model inputs:   0%|          | 0/1 [00:00<?, ?it/s]
+Prepare model inputs: 100%|██████████| 1/1 [00:00<00:00, 34.93it/s]
+
+
+
+
+
+
+Prepare model inputs:   0%|          | 0/1 [00:00<?, ?it/s]
+Prepare model inputs: 100%|██████████| 1/1 [00:00<00:00, 24.99it/s]
+
+
+
+
+
+
+Prepare model inputs:   0%|          | 0/1 [00:00<?, ?it/s]
+Prepare model inputs: 100%|██████████| 1/1 [00:00<00:00, 27.17it/s]
+
+
+
+
+
+
+Prepare model inputs:   0%|          | 0/1 [00:00<?, ?it/s]
+Prepare model inputs: 100%|██████████| 1/1 [00:00<00:00,  2.22it/s]
+Prepare model inputs: 100%|██████████| 1/1 [00:00<00:00,  2.22it/s]
+
+
+[2026-11-30T19:41:32] Lô 13/20 xong (sub1) trong 7215s = 144.3s/mẫu
+
+
+
+
+Prepare model inputs:   0%|          | 0/50 [00:00<?, ?it/s]
+Prepare model inputs:   6%|▌         | 3/50 [00:00<00:01, 27.73it/s]
+Prepare model inputs:  12%|█▏        | 6/50 [00:00<00:01, 22.84it/s]
+Prepare model inputs:  18%|█▊        | 9/50 [00:00<00:01, 22.95it/s]
+Prepare model inputs:  24%|██▍       | 12/50 [00:00<00:02, 18.13it/s]
+Prepare model inputs:  32%|███▏      | 16/50 [00:00<00:01, 20.74it/s]
+Prepare model inputs:  38%|███▊      | 19/50 [00:00<00:01, 21.06it/s]
+Prepare model inputs:  44%|████▍     | 22/50 [00:01<00:01, 19.06it/s]
+Prepare model inputs:  54%|█████▍    | 27/50 [00:01<00:00, 23.14it/s]
+Prepare model inputs:  60%|██████    | 30/50 [00:01<00:00, 23.28it/s]
+Prepare model inputs:  66%|██████▌   | 33/50 [00:01<00:00, 23.32it/s]
+Prepare model inputs:  72%|███████▏  | 36/50 [00:01<00:00, 21.97it/s]
+Prepare model inputs:  80%|████████  | 40/50 [00:01<00:00, 24.02it/s]
+Prepare model inputs:  88%|████████▊ | 44/50 [00:01<00:00, 27.19it/s]
+Prepare model inputs:  94%|█████████▍| 47/50 [00:02<00:00, 26.66it/s]
+Prepare model inputs: 100%|██████████| 50/50 [00:02<00:00, 24.06it/s]
+
+
+[2026-11-30T20:41:48] Lô 14/20 xong (ok) trong 3616s = 72.3s/mẫu | tổng 14/20 lô
+
+
+
+
+Prepare model inputs:   0%|          | 0/50 [00:00<?, ?it/s]
+Prepare model inputs:   4%|▍         | 2/50 [00:00<00:03, 15.58it/s]
+Prepare model inputs:  14%|█▍        | 7/50 [00:00<00:02, 19.85it/s]
+Prepare model inputs:  26%|██▌       | 13/50 [00:00<00:01, 31.99it/s]
+Prepare model inputs:  34%|███▍      | 17/50 [00:00<00:01, 22.21it/s]
+Prepare model inputs:  42%|████▏     | 21/50 [00:00<00:01, 25.63it/s]
+Prepare model inputs:  52%|█████▏    | 26/50 [00:00<00:00, 30.88it/s]
+Prepare model inputs:  60%|██████    | 30/50 [00:01<00:00, 26.44it/s]
+Prepare model inputs:  68%|██████▊   | 34/50 [00:01<00:00, 28.27it/s]
+Prepare model inputs:  76%|███████▌  | 38/50 [00:01<00:00, 26.05it/s]
+Prepare model inputs:  82%|████████▏ | 41/50 [00:01<00:00, 23.85it/s]
+Prepare model inputs:  88%|████████▊ | 44/50 [00:01<00:00, 23.23it/s]
+Prepare model inputs:  96%|█████████▌| 48/50 [00:01<00:00, 26.23it/s]
+Prepare model inputs: 100%|██████████| 50/50 [00:01<00:00, 26.04it/s]
+
+
+[2026-11-30T21:43:42] Lô 15/20 xong (ok) trong 3713s = 74.3s/mẫu | tổng 15/20 lô
+
+
+
+
+Prepare model inputs:   0%|          | 0/50 [00:00<?, ?it/s]
+Prepare model inputs:   8%|▊         | 4/50 [00:00<00:02, 22.52it/s]
+Prepare model inputs:  14%|█▍        | 7/50 [00:00<00:01, 21.63it/s]
+Prepare model inputs:  20%|██        | 10/50 [00:00<00:02, 18.83it/s]
+Prepare model inputs:  26%|██▌       | 13/50 [00:00<00:02, 18.41it/s]
+Prepare model inputs:  34%|███▍      | 17/50 [00:00<00:01, 20.82it/s]
+Prepare model inputs:  40%|████      | 20/50 [00:00<00:01, 21.27it/s]
+Prepare model inputs:  46%|████▌     | 23/50 [00:01<00:01, 19.91it/s]
+Prepare model inputs:  52%|█████▏    | 26/50 [00:01<00:01, 20.00it/s]
+Prepare model inputs:  58%|█████▊    | 29/50 [00:01<00:01, 20.32it/s]
+Prepare model inputs:  66%|██████▌   | 33/50 [00:01<00:00, 23.70it/s]
+Prepare model inputs:  72%|███████▏  | 36/50 [00:01<00:00, 22.50it/s]
+Prepare model inputs:  78%|███████▊  | 39/50 [00:01<00:00, 23.77it/s]
+Prepare model inputs:  84%|████████▍ | 42/50 [00:02<00:00, 17.49it/s]
+Prepare model inputs:  92%|█████████▏| 46/50 [00:02<00:00, 21.63it/s]
+Prepare model inputs: 100%|██████████| 50/50 [00:02<00:00, 21.93it/s]
+
+
+[2026-11-30T22:45:00] Lô 16/20 xong (ok) trong 3679s = 73.6s/mẫu | tổng 16/20 lô
+
+
+
+
+Prepare model inputs:   0%|          | 0/50 [00:00<?, ?it/s]
+Prepare model inputs:   4%|▍         | 2/50 [00:00<00:02, 17.92it/s]
+Prepare model inputs:  14%|█▍        | 7/50 [00:00<00:01, 35.20it/s]
+Prepare model inputs:  24%|██▍       | 12/50 [00:00<00:01, 36.74it/s]
+Prepare model inputs:  32%|███▏      | 16/50 [00:00<00:01, 30.77it/s]
+Prepare model inputs:  42%|████▏     | 21/50 [00:00<00:00, 36.28it/s]
+Prepare model inputs:  54%|█████▍    | 27/50 [00:00<00:00, 35.22it/s]
+Prepare model inputs:  62%|██████▏   | 31/50 [00:00<00:00, 35.81it/s]
+Prepare model inputs:  70%|███████   | 35/50 [00:01<00:00, 35.76it/s]
+Prepare model inputs:  78%|███████▊  | 39/50 [00:01<00:00, 35.64it/s]
+Prepare model inputs:  86%|████████▌ | 43/50 [00:01<00:00, 30.46it/s]
+Prepare model inputs:  94%|█████████▍| 47/50 [00:01<00:00, 31.66it/s]
+Prepare model inputs: 100%|██████████| 50/50 [00:01<00:00, 31.99it/s]
+
+
+[2026-11-30T23:38:16] Lô 17/20 xong (ok) trong 3196s = 63.9s/mẫu | tổng 17/20 lô
+
+
+
+
+Prepare model inputs:   0%|          | 0/50 [00:00<?, ?it/s]
+Prepare model inputs:   8%|▊         | 4/50 [00:00<00:01, 31.72it/s]~/miniconda3/envs/sciver-vllm/lib/python3.10/site-packages/PIL/Image.py:3578: DecompressionBombWarning: Image size (136704000 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
+  warnings.warn(
+
+Prepare model inputs:  16%|█▌        | 8/50 [00:02<00:16,  2.56it/s]
+Prepare model inputs:  24%|██▍       | 12/50 [00:02<00:09,  4.13it/s]
+Prepare model inputs:  28%|██▊       | 14/50 [00:03<00:07,  4.95it/s]
+Prepare model inputs:  32%|███▏      | 16/50 [00:03<00:08,  4.12it/s]
+Prepare model inputs:  36%|███▌      | 18/50 [00:03<00:06,  5.24it/s]
+Prepare model inputs:  46%|████▌     | 23/50 [00:04<00:02,  9.15it/s]
+Prepare model inputs:  56%|█████▌    | 28/50 [00:04<00:01, 13.55it/s]
+Prepare model inputs:  62%|██████▏   | 31/50 [00:04<00:01, 15.47it/s]
+Prepare model inputs:  68%|██████▊   | 34/50 [00:04<00:00, 17.78it/s]
+Prepare model inputs:  74%|███████▍  | 37/50 [00:04<00:00, 18.94it/s]
+Prepare model inputs:  82%|████████▏ | 41/50 [00:04<00:00, 13.35it/s]
+Prepare model inputs:  90%|█████████ | 45/50 [00:05<00:00, 15.98it/s]
+Prepare model inputs:  96%|█████████▌| 48/50 [00:05<00:00, 18.02it/s]
+Prepare model inputs: 100%|██████████| 50/50 [00:05<00:00,  9.44it/s]
+
+
+[2026-12-01T00:47:38] Lô 18/20 xong (ok) trong 4162s = 83.2s/mẫu | tổng 18/20 lô
+
+
+
+
+Prepare model inputs:   0%|          | 0/50 [00:00<?, ?it/s]
+Prepare model inputs:   6%|▌         | 3/50 [00:00<00:01, 24.46it/s]
+Prepare model inputs:  12%|█▏        | 6/50 [00:00<00:03, 13.72it/s]
+Prepare model inputs:  18%|█▊        | 9/50 [00:00<00:02, 15.94it/s]
+Prepare model inputs:  22%|██▏       | 11/50 [00:00<00:02, 16.48it/s]
+Prepare model inputs:  28%|██▊       | 14/50 [00:01<00:03,  9.92it/s]
+Prepare model inputs:  32%|███▏      | 16/50 [00:01<00:02, 11.38it/s]
+Prepare model inputs:  36%|███▌      | 18/50 [00:01<00:02, 12.50it/s]
+Prepare model inputs:  44%|████▍     | 22/50 [00:01<00:01, 16.78it/s]
+Prepare model inputs:  50%|█████     | 25/50 [00:01<00:01, 19.45it/s]
+Prepare model inputs:  60%|██████    | 30/50 [00:01<00:00, 23.31it/s]
+Prepare model inputs:  68%|██████▊   | 34/50 [00:01<00:00, 23.86it/s]
+Prepare model inputs:  74%|███████▍  | 37/50 [00:02<00:00, 24.47it/s]
+Prepare model inputs:  80%|████████  | 40/50 [00:02<00:00, 19.71it/s]
+Prepare model inputs:  86%|████████▌ | 43/50 [00:02<00:00, 14.35it/s]
+Prepare model inputs:  90%|█████████ | 45/50 [00:02<00:00, 11.78it/s]
+Prepare model inputs:  94%|█████████▍| 47/50 [00:03<00:00, 12.46it/s]
+Prepare model inputs: 100%|██████████| 50/50 [00:03<00:00, 12.92it/s]
+Prepare model inputs: 100%|██████████| 50/50 [00:03<00:00, 15.28it/s]
+
+
+ERROR 12-01 01:03:21 [dump_input.py:76] Dumping scheduler output for model execution: SchedulerOutput(scheduled_new_reqs=[NewRequestData(req_id=284,prompt_token_ids_len=7672,mm_kwargs=[{'image_grid_thw': MultiModalFieldElem(modality='image', key='image_grid_thw', data=tensor([  1,  68, 132]), field=MultiModalBatchedField()), 'pixel_values': MultiModalFieldElem(modality='image', key='pixel_values', data=tensor([[1.9297, 1.9297, 1.9297,  ..., 2.1406, 2.1406, 2.1406],
+
+ERROR 12-01 01:03:21 [dump_input.py:76]         [1.9297, 1.9297, 1.9297,  ..., 2.1406, 2.1406, 2.1406],
+
+ERROR 12-01 01:03:21 [dump_input.py:76]         [1.9297, 1.9297, 1.9297,  ..., 2.1406, 2.1406, 2.1406],
+
+ERROR 12-01 01:03:21 [dump_input.py:76]         ...,
+
+ERROR 12-01 01:03:21 [dump_input.py:76]         [1.9297, 1.9297, 1.9297,  ..., 2.1406, 2.1406, 2.1406],
+
+ERROR 12-01 01:03:21 [dump_input.py:76]         [1.9297, 1.9297, 1.9297,  ..., 2.1406, 2.1406, 2.1406],
+
+ERROR 12-01 01:03:21 [dump_input.py:76]         [1.9297, 1.9297, 1.9297,  ..., 2.1406, 2.1406, 2.1406]],
+
+ERROR 12-01 01:03:21 [dump_input.py:76]        dtype=torch.bfloat16), field=MultiModalFlatField(slices=[(slice(0, tensor(8976), None),), (slice(tensor(8976), tensor(11504), None),)], dim=0))}, {'image_grid_thw': MultiModalFieldElem(modality='image', key='image_grid_thw', data=tensor([  1,  16, 158]), field=MultiModalBatchedField()), 'pixel_values': MultiModalFieldElem(modality='image', key='pixel_values', data=tensor([[1.9297, 1.9297, 1.9297,  ..., 2.1406, 2.1406, 2.1406],
+
+ERROR 12-01 01:03:21 [dump_input.py:76]         [1.9297, 1.9297, 1.9297,  ..., 2.1406, 2.1406, 2.0625],
+
+ERROR 12-01 01:03:21 [dump_input.py:76]         [1.9297, 1.9297, 1.9297,  ..., 2.1406, 2.1406, 2.1406],
+
+ERROR 12-01 01:03:21 [dump_input.py:76]         ...,
+
+ERROR 12-01 01:03:21 [dump_input.py:76]         [1.9297, 1.9141, 1.9297,  ..., 2.1406, 2.1406, 2.1094],
+
+ERROR 12-01 01:03:21 [dump_input.py:76]         [1.9141, 1.9141, 1.9141,  ..., 2.1406, 2.1406, 2.1406],
+
+ERROR 12-01 01:03:21 [dump_input.py:76]         [1.8984, 1.8984, 1.9141,  ..., 2.1406, 2.1250, 2.1250]],
+
+ERROR 12-01 01:03:21 [dump_input.py:76]        dtype=torch.bfloat16), field=MultiModalFlatField(slices=[(slice(0, tensor(8976), None),), (slice(tensor(8976), tensor(11504), None),)], dim=0))}],mm_hashes=['4cd4cf74a4d952290c138956f8bb2d300cbfe71edcf4a5d6a1a80aabd2aebb00', 'b594f2844e5cce2740ceeeffea863d1ef84b5d25febc994fa8b250aa26999938'],mm_positions=[PlaceholderRange(offset=15, length=2244, is_embed=None), PlaceholderRange(offset=2261, length=632, is_embed=None)],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=10240, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([2114, 2139, 2157, 2162, 2167, 2650, 2649, 2648, 2647, 2646, 2645, 2644, 2643, 2642, 2641, 2640, 2639, 2638, 2637, 2636, 2448, 499, 672, 654, 240, 36, 439, 309, 2067, 838, 2475, 2483, 222, 2474, 1990, 2072, 2366, 1353, 639, 2215, 1681, 1821, 1590, 919, 2555, 2263, 2635, 763, 759, 755, 751, 747, 743, 739, 2430, 2405, 2128, 74, 487, 2446, 1952, 1978, 2607, 1860, 1398, 1003, 2030, 979, 1807, 2790, 1428, 1452, 1204, 1855, 2052, 41, 1822, 1214, 1972, 1932, 2616, 921, 1994, 2164, 468, 1215, 2720, 2821, 559, 2702, 1925, 1604, 1262, 2317, 1159, 311, 2473, 1849, 1392, 811, 1473, 1141, 1735, 2613, 8, 2381, 1044, 2246, 1165, 1446, 2603, 626, 1197, 647, 651, 199, 1123, 1208, 2558, 1075, 1065, 2860, 395, 2737, 1843, 1833, 2728, 2717, 1195, 1642, 1687, 1697, 2582, 2315, 2384, 2229, 699, 1856, 575, 658, 641, 1119, 2730, 587, 777, 481, 1844, 2783, 925, 1021, 219, 2795, 2275, 749, 2132, 2704, 2539, 861, 257, 1063, 2799, 668, 1025, 2035, 2312, 832, 47, 1143, 2390, 2482, 2469, 881, 77, 315, 433, 1889, 1134, 657, 675, 474, 2443, 868, 2393, 2843, 2138, 1242, 1798, 1968, 681, 1057, 1541, 1603, 2775, 753, 365, 232, 2119, 944, 1216, 2323, 2444, 2508, 830, 353, 2491, 2818, 1674, 2403, 2423, 1347, 1450, 2487, 1686, 942, 2920, 2923, 2924, 637, 633, 1154, 2352, 1781, 1761, 824, 1484, 2399, 577, 28, 947, 27, 238, 2671, 573, 628, 120, 115, 69, 75, 2131, 926, 1901, 9, 1588, 1827, 913, 929, 2142, 560, 1675, 34, 720, 741, 2258, 700, 457, 258, 1937, 2541, 1862, 1094, 460, 2572, 659, 677, 1147, 880, 2741, 963, 1824, 2592, 1602, 768, 1209, 2750, 688, 717, 1592, 466, 737, 730, 725, 2763, 608, 1221, 245, 1425, 2466, 1658, 1343, 355, 2840, 169, 168, 167, 166, 165, 164, 163, 162, 161, 160, 159, 158, 157, 156, 155, 154, 153, 152, 151, 150, 149, 148, 147, 146, 145, 144, 143, 1138, 1333, 2061, 2875, 950, 957, 1102, 840, 1104, 275, 2000, 1880, 1199, 1933, 2420, 974, 521, 735, 2672, 1258, 2862, 1291, 1290, 1039, 286, 1542, 1991, 497, 912, 2673, 2332, 1785, 1755, 1997, 2297, 788, 2701, 1523, 1083, 2106, 525, 367, 373, 379, 385, 2939, 2933, 2927, 2551, 1486, 312, 441, 1980, 775, 86, 2299, 941, 520, 2118, 419, 512, 195, 194, 193, 192, 191, 190, 189, 188, 187, 186, 185, 184, 183, 182, 181, 180, 179, 178, 177, 176, 175, 174, 173, 172, 171, 170, 1876, 354, 1434, 1454, 2148, 2883, 1411, 1416, 1424, 1388, 1708, 752, 2680, 1996, 104, 1884, 2768, 2788, 2724, 2687, 1713, 1835, 2735, 2615, 1061, 2495, 1472, 831, 816, 1903, 1176, 409, 1332, 2710, 1427, 1431, 1435, 1439, 1443, 1447, 1451, 1455, 1459, 1463, 1467, 2611, 1927, 2019, 458, 1555, 455, 2661, 1205, 1881, 1624, 280, 1107, 2109, 2117, 955, 2195, 2096, 461, 473, 479, 485, 503, 2453, 617, 2835, 263, 2715, 927, 778, 1466],),num_computed_tokens=0,lora_request=None), NewRequestData(req_id=285,prompt_token_ids_len=22931,mm_kwargs=[{'image_grid_thw': MultiModalFieldElem(modality='image', key='image_grid_thw', data=tensor([  1, 154, 422]), field=MultiModalBatchedField()), 'pixel_values': MultiModalFieldElem(modality='image', key='pixel_values', data=tensor([[1.9297, 1.9297, 1.9297,  ..., 2.1406, 2.1406, 2.1406],
+
+ERROR 12-01 01:03:21 [dump_input.py:76]         [1.9297, 1.9297, 1.9297,  ..., 2.1406, 2.1406, 2.1406],
+
+ERROR 12-01 01:03:21 [dump_input.py:76]         [1.9297, 1.9297, 1.9297,  ..., 2.1406, 2.1406, 2.1406],
+
+ERROR 12-01 01:03:21 [dump_input.py:76]         ...,
+
+ERROR 12-01 01:03:21 [dump_input.py:76]         [1.9297, 1.9297, 1.9297,  ..., 2.1406, 2.1406, 2.1406],
+
+ERROR 12-01 01:03:21 [dump_input.py:76]         [1.9297, 1.9297, 1.9297,  ..., 2.1406, 2.1406, 2.1406],
+
+ERROR 12-01 01:03:21 [dump_input.py:76]         [1.9297, 1.9297, 1.9297,  ..., 2.1406, 2.1406, 2.1406]],
+
+ERROR 12-01 01:03:21 [dump_input.py:76]        dtype=torch.bfloat16), field=MultiModalFlatField(slices=[(slice(0, tensor(64988), None),), (slice(tensor(64988), tensor(67356), None),)], dim=0))}, {'image_grid_thw': MultiModalFieldElem(modality='image', key='image_grid_thw', data=tensor([  1,  16, 148]), field=MultiModalBatchedField()), 'pixel_values': MultiModalFieldElem(modality='image', key='pixel_values', data=tensor([[ 1.7812,  1.4922,  0.5000,  ...,  2.1406,  2.1406,  2.1406],
+
+ERROR 12-01 01:03:21 [dump_input.py:76]         [ 0.5859,  0.5859,  0.5859,  ...,  2.1406,  2.1406,  2.1250],
+
+ERROR 12-01 01:03:21 [dump_input.py:76]         [ 0.7617, -1.7500,  0.4551,  ...,  2.1406,  2.1406,  2.1406],
+
+ERROR 12-01 01:03:21 [dump_input.py:76]         ...,
+
+ERROR 12-01 01:03:21 [dump_input.py:76]         [ 1.9297,  1.9297,  1.9297,  ...,  0.6953, -1.4766,  0.9922],
+
+ERROR 12-01 01:03:21 [dump_input.py:76]         [ 1.9297,  1.9297,  1.9297,  ...,  2.1406,  2.1406,  2.1406],
+
+ERROR 12-01 01:03:21 [dump_input.py:76]         [ 1.9297,  1.9297,  1.9297,  ...,  2.1406,  2.1406,  2.1406]],
+
+ERROR 12-01 01:03:21 [dump_input.py:76]        dtype=torch.bfloat16), field=MultiModalFlatField(slices=[(slice(0, tensor(64988), None),), (slice(tensor(64988), tensor(67356), None),)], dim=0))}],mm_hashes=['4319f6b999414844578b6788df9c99774fc98bb578160f3f8d13e940354cf681', '4ff6acfc83210743d19be75ff78026867667f701f9aa274b72501fd3f0bd5ccb'],mm_positions=[PlaceholderRange(offset=15, length=16247, is_embed=None), PlaceholderRange(offset=16264, length=592, is_embed=None)],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=10240, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([2041, 1080, 1505, 624, 2880, 570, 5, 646, 779, 2334, 2173, 1813, 2590, 2082, 1650, 1357, 652, 2578, 2833, 1757, 670, 2630, 2604, 2314, 2357, 761, 1848, 1853, 1858, 1275, 2808, 1008, 1225],),num_computed_tokens=0,lora_request=None)], scheduled_cached_reqs=CachedRequestData(req_ids=['282', '283'], resumed_from_preemption=[false, false], new_token_ids=[], new_block_ids=[null, null], num_computed_tokens=[23336, 3615]), num_scheduled_tokens={282: 1, 283: 1, 284: 7672, 285: 518}, total_num_scheduled_tokens=8192, scheduled_spec_decode_tokens={}, scheduled_encoder_inputs={284: [0, 1], 285: [0]}, num_common_prefix_blocks=[0], finished_req_ids=['280'], free_encoder_mm_hashes=['993060bc4468bf92864f0b98dcb12c1c62c5c8f98635a655691bb63ec3eb6289', '280be321ba3f486fd83459c5999e84f04907d3c916bf168e63a17def44c9641f', '7b6c650ebc5d063922e321dee7c3bd3f7758948c809d1c582e72540b028e10e4', '80683f3561e5619832fdefc6f3d1969fd26d77d8871ac8c7e674636e260bc15c'], structured_output_request_ids={}, grammar_bitmask=null, kv_connector_metadata=null)
+[2026-12-01T01:03:21] LỖI ENGINE (RuntimeError: CUDA driver error: device not ready) ở nhóm 900..949 — lô 18 đã sập 1 lần -> thoát để khởi động lại
