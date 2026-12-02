@@ -23,8 +23,13 @@ _V2 = re.compile(
 
 
 def orig_pred(r):
-    """True nếu có 'yes' ở bất kỳ đâu (acc_evaluation.py)."""
-    return bool(r) and "yes" in r.lower()
+    """Đúng logic acc_evaluation.py: có 'yes' ở bất kỳ đâu → True, không có → False.
+    Câu trả lời rỗng/None → None (tính là sai với cả hai nhãn), vì acc_evaluation.py chỉ cộng điểm
+    khi `item["response"]` khác rỗng. Trước 03/12/2026 hàm này trả False cho câu rỗng (đúng nếu nhãn False);
+    chấm lại E0 val/test và Table 4 cho cùng điểm vì không có câu rỗng nào mang nhãn False."""
+    if not r:
+        return None
+    return "yes" in r.lower()
 
 
 def strict_v1(r):
@@ -44,7 +49,7 @@ def strict_v2(r):
 
 
 def correct(pred, label):
-    """pred: 'yes'/'no'/None (chặt) hoặc bool (gốc)."""
+    """pred: 'yes'/'no'/None (chặt) hoặc bool/None (gốc). None luôn là sai."""
     if isinstance(pred, bool):
         return pred == (label is True)
     return pred is not None and (pred == "yes") == (label is True)
