@@ -1,0 +1,5 @@
+[2026-12-09T03:11:10] == parity20_valset.json: 20 mẫu, 1 lô x 50; đã xong 0 lô
+[2026-12-09T03:11:10] [patch] Nạp mô hình, kwargs: {'tensor_parallel_size': 1, 'limit_mm_per_prompt': {'image': 2}, 'max_model_len': 45056, 'gpu_memory_utilization': 0.86, 'max_num_seqs': 16, 'cpu_offload_gb': 7.0}
+[2026-12-09T03:12:52] [patch] Nạp xong sau 101.9s
+[2026-12-09T03:30:28] Lô 1/1 xong (ok) trong 1158s = 57.9s/mẫu | tổng 1/1 lô
+[2026-12-09T03:30:28] == XONG parity20_valset.json: 20 mẫu, lỗi chạy 0 -> ~/capstone-sciver/outputs/noise_orig20_t0/Qwen2.5-VL-7B-Instruct.json
