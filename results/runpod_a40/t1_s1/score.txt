@@ -1,0 +1,7 @@
+loại            n       gốc   chặt v1   chặt v2
+direct        248      58.9      55.6      58.5
+parallel      245      47.3      43.3      45.3
+sequential    251      56.2      52.6      54.6
+analytical    256      62.5      57.4      61.3
+total        1000      56.3      52.3      55.0
+Không đọc được kết luận: chặt v1 73/1000, chặt v2 30/1000

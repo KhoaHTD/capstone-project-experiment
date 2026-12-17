@@ -1,0 +1,8 @@
+date: 2026-12-16T10:42:40+00:00
+sciver_commit: 0a97282dec3f500e0b10d12ea4d3b3eaf19993e3
+sciver_pilot_commit: 9b3294bfe7ce59176f0085cd1ef1af26ce788c20
+gpu: NVIDIA A40, 595.112.13
+vllm: 0.9.0.1
+torch: 2.7.0
+transformers: 4.51.3
+openai: 1.55.0

@@ -1,0 +1,67 @@
+=== [2026-12-16 10:42:41] RUN=t1_s2
+NVIDIA A40, 595.112.13, 46068 MiB
+valset: 1000 claim, thiếu 0 file []
+INFO 12-16 10:43:04 [__init__.py:243] Automatically detected platform cuda.
+[10:43:11] [lô] 1000 claim, 20 lô x 50, đã xong 0 lô; T=1.0, max_tokens=10240, revision=không ghim, seed=2
+[10:43:12] [lô] nạp mô hình, tham số: {'tensor_parallel_size': 1, 'limit_mm_per_prompt': {'image': 2}, 'seed': 2}
+INFO 12-16 10:43:12 [__init__.py:31] Available plugins for group vllm.general_plugins:
+INFO 12-16 10:43:12 [__init__.py:33] - lora_filesystem_resolver -> vllm.plugins.lora_resolvers.filesystem_resolver:register_filesystem_resolver
+INFO 12-16 10:43:12 [__init__.py:36] All plugins in this group will be loaded. Set `VLLM_PLUGINS` to control which plugins to load.
+INFO 12-16 10:43:43 [config.py:793] This model supports multiple tasks: {'generate', 'classify', 'embed', 'score', 'reward'}. Defaulting to 'generate'.
+INFO 12-16 10:43:43 [config.py:2118] Chunked prefill is enabled with max_num_batched_tokens=8192.
+INFO 12-16 10:43:46 [core.py:438] Waiting for init message from front-end.
+INFO 12-16 10:43:46 [core.py:65] Initializing a V1 LLM engine (v0.9.0.1) with config: model='Qwen/Qwen2.5-VL-7B-Instruct', speculative_config=None, tokenizer='Qwen/Qwen2.5-VL-7B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config={}, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=128000, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_backend=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=2, served_model_name=Qwen/Qwen2.5-VL-7B-Instruct, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=True, pooler_config=None, compilation_config={"level": 3, "custom_ops": ["none"], "splitting_ops": ["vllm.unified_attention", "vllm.unified_attention_with_output"], "compile_sizes": [], "inductor_compile_config": {"enable_auto_functionalized_v2": false}, "use_cudagraph": true, "cudagraph_num_of_warmups": 1, "cudagraph_capture_sizes": [512, 504, 496, 488, 480, 472, 464, 456, 448, 440, 432, 424, 416, 408, 400, 392, 384, 376, 368, 360, 352, 344, 336, 328, 320, 312, 304, 296, 288, 280, 272, 264, 256, 248, 240, 232, 224, 216, 208, 200, 192, 184, 176, 168, 160, 152, 144, 136, 128, 120, 112, 104, 96, 88, 80, 72, 64, 56, 48, 40, 32, 24, 16, 8, 4, 2, 1], "max_capture_size": 512}
+WARNING 12-16 10:43:48 [utils.py:2671] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x790ba835b5b0>
+INFO 12-16 10:43:49 [parallel_state.py:1064] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+WARNING 12-16 10:44:17 [topk_topp_sampler.py:58] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+INFO 12-16 10:44:17 [gpu_model_runner.py:1531] Starting to load model Qwen/Qwen2.5-VL-7B-Instruct...
+WARNING 12-16 10:44:17 [vision.py:90] Current `vllm-flash-attn` has a bug inside vision module, so we use xformers backend instead. You can run `pip install flash-attn` to use flash-attention backend.
+INFO 12-16 10:44:17 [cuda.py:217] Using Flash Attention backend on V1 engine.
+INFO 12-16 10:44:17 [backends.py:35] Using InductorAdaptor
+INFO 12-16 10:44:17 [weight_utils.py:291] Using model weights format ['*.safetensors']
+INFO 12-16 10:44:25 [default_loader.py:280] Loading weights took 7.22 seconds
+INFO 12-16 10:44:25 [gpu_model_runner.py:1549] Model loading took 15.6271 GiB and 7.962871 seconds
+INFO 12-16 10:44:33 [gpu_model_runner.py:1863] Encoder cache will be initialized with a budget of 98304 tokens, and profiled with 1 video items of the maximum feature size.
+INFO 12-16 10:44:56 [backends.py:459] Using cache directory: /root/.cache/vllm/torch_compile_cache/4e47a431c4/rank_0_0 for vLLM's torch.compile
+INFO 12-16 10:44:56 [backends.py:469] Dynamo bytecode transform time: 12.74 s
+INFO 12-16 10:45:01 [backends.py:132] Directly load the compiled graph(s) for shape None from the cache, took 4.459 s
+INFO 12-16 10:45:01 [monitor.py:33] torch.compile takes 12.74 s in total
+INFO 12-16 10:45:03 [kv_cache_utils.py:637] GPU KV cache size: 401,920 tokens
+INFO 12-16 10:45:03 [kv_cache_utils.py:640] Maximum concurrency for 128,000 tokens per request: 3.14x
+INFO 12-16 10:45:25 [gpu_model_runner.py:1933] Graph capturing finished in 22 secs, took 0.46 GiB
+INFO 12-16 10:45:25 [core.py:167] init engine (profile, create kv cache, warmup model) took 59.82 seconds
+[10:45:33] [lô] nạp xong sau 141.5s, RAM 23.4/50 GB
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+[10:47:13] [lô] lô 1/20 xong trong 4.0 phút | tổng 1/20 lô | RAM 25.6/50 GB
+[10:48:59] [lô] lô 2/20 xong trong 1.8 phút | tổng 2/20 lô | RAM 28.1/50 GB
+[10:50:44] [lô] lô 3/20 xong trong 1.7 phút | tổng 3/20 lô | RAM 29.2/50 GB
+[10:52:55] [lô] lô 4/20 xong trong 2.2 phút | tổng 4/20 lô | RAM 28.9/50 GB
+[10:54:22] [lô] lô 5/20 xong trong 1.5 phút | tổng 5/20 lô | RAM 29.2/50 GB
+[10:55:56] [lô] lô 6/20 xong trong 1.6 phút | tổng 6/20 lô | RAM 29.6/50 GB
+[10:57:15] [lô] lô 7/20 xong trong 1.3 phút | tổng 7/20 lô | RAM 29.8/50 GB
+[10:58:38] [lô] lô 8/20 xong trong 1.4 phút | tổng 8/20 lô | RAM 29.6/50 GB
+[11:00:17] [lô] lô 9/20 xong trong 1.6 phút | tổng 9/20 lô | RAM 30.3/50 GB
+[11:01:39] [lô] lô 10/20 xong trong 1.4 phút | tổng 10/20 lô | RAM 30.0/50 GB
+[11:03:39] [lô] lô 11/20 xong trong 2.0 phút | tổng 11/20 lô | RAM 31.9/50 GB
+[11:06:14] [lô] lô 12/20 xong trong 2.6 phút | tổng 12/20 lô | RAM 31.5/50 GB
+[11:08:42] [lô] lô 13/20 xong trong 2.5 phút | tổng 13/20 lô | RAM 32.5/50 GB
+[11:10:50] [lô] lô 14/20 xong trong 2.1 phút | tổng 14/20 lô | RAM 31.9/50 GB
+[11:12:58] [lô] lô 15/20 xong trong 2.1 phút | tổng 15/20 lô | RAM 31.7/50 GB
+[11:15:07] [lô] lô 16/20 xong trong 2.2 phút | tổng 16/20 lô | RAM 32.2/50 GB
+[11:16:51] [lô] lô 17/20 xong trong 1.7 phút | tổng 17/20 lô | RAM 31.6/50 GB
+  warnings.warn(
+[11:19:34] [lô] lô 18/20 xong trong 2.7 phút | tổng 18/20 lô | RAM 33.0/50 GB
+[11:22:25] [lô] lô 19/20 xong trong 2.8 phút | tổng 19/20 lô | RAM 32.9/50 GB
+[11:24:41] [lô] lô 20/20 xong trong 2.3 phút | tổng 20/20 lô | RAM 31.9/50 GB
+[11:24:41] [lô] xong: 1000 claim -> /workspace/results/t1_s2/responses/Qwen2.5-VL-7B-Instruct.json
+Thời gian chạy: 42 phút
+1000
+Accuracy (cách chấm gốc):
+{
+    "direct": 0.592741935483871,
+    "analytical": 0.59765625,
+    "parallel": 0.5306122448979592,
+    "sequential": 0.5219123505976095,
+    "total": 0.561
+}=== [2026-12-16 11:24:45] XONG RUN=t1_s2 -> /workspace/results/t1_s2
